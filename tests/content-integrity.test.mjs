@@ -1059,7 +1059,7 @@ test("broad sediment-in-water guide owns household scope without replacing the b
   const topic = topics.split(/\r?\n/).find((row) => row.startsWith("Sediment in water,"));
   assert.ok(article && bath);
   assert.equal(article.published_date, "2026-10-16");
-  assert.equal(article.updated_date, "2026-10-16");
+  assert.equal(article.updated_date, "2026-11-30");
   assert.equal(article.primary_category, "plumbing");
   assert.deepEqual(article.room_or_location, ["whole-house", "bathroom", "kitchen"]);
   assert.ok(topic?.includes(",published,") && topic.includes("/plumbing/sediment-in-water/"));
@@ -1068,6 +1068,8 @@ test("broad sediment-in-water guide owns household scope without replacing the b
     assert.ok(article.body_sections.some((section) => section.id === id), id);
   }
   assert.ok(article.body_sections.some((section) => section.link?.href === "/plumbing/sediment-in-bath-water/"));
+  assert.ok(article.body_sections.some((section) => section.link?.href === "/plumbing/low-water-pressure-one-faucet/"));
+  assert.ok(article.related_articles.includes("low-water-pressure-one-faucet"));
   assert.ok(bath.related_articles.includes(article.slug));
   assert.equal(article.image.src, "/images/sediment-in-water-source-patterns.webp");
   assert.equal(article.image.width, 1536);
@@ -2367,4 +2369,45 @@ test("furnace cold-air guide separates normal blower transitions from heating fa
   assert.match(body, /Carbon monoxide is colorless and odorless/i);
   assert.match(body, /Do not remove furnace or air-handler panels/i);
   assert.doesNotMatch(body, /every furnace blows cold air|always means (?:the )?flame sensor|(?:homeowners?|you) (?:can|should) run the system without (?:a|the) filter|(?:homeowners?|you) (?:can|should) bypass (?:the )?(?:limit|safety) switch|clean (?:the )?flame sensor yourself/i);
+});
+
+test("single-faucet low-flow guide isolates fixture restrictions without claiming a whole-house pressure diagnosis", async () => {
+  const article = registry.find((item) => item.slug === "low-water-pressure-one-faucet");
+  const sediment = registry.find((item) => item.slug === "sediment-in-water");
+  const topic = topics.split(/\r?\n/).find((row) => row.startsWith("Single faucet has low water flow,"));
+  assert.ok(article && sediment && topic);
+  assert.equal(article.primary_category, "plumbing");
+  assert.equal(article.content_type, "diagnostic-guide");
+  assert.equal(article.published_date, "2026-11-30");
+  assert.equal(article.updated_date, "2026-11-30");
+  assert.equal(article.reviewed_date, null);
+  assert.deepEqual(article.room_or_location, ["bathroom", "kitchen"]);
+  assert.deepEqual(article.symptoms, ["water-pressure", "plumbing-behavior"]);
+  assert.ok(topic.includes(",published,high,/plumbing/low-water-pressure-one-faucet/"));
+  assert.match(article.direct_answer, /restriction at that faucet or its local supply path/i);
+  assert.match(article.direct_answer, /compare another fixture, then test the affected faucet on cold and hot separately/i);
+  assert.ok(article.body_sections.some((section) => section.id === "scope-patterns" && section.table?.rows.length === 6));
+  for (const id of ["aerator", "hot-versus-cold", "shutoffs-and-connectors", "cartridge", "pull-down", "after-plumbing-work", "professional-help", "bottom-line"]) {
+    assert.ok(article.body_sections.some((section) => section.id === id), id);
+  }
+  assert.ok(article.body_sections.some((section) => section.id === "safe-checks" && section.bullets?.length === 7));
+  assert.equal(article.image.src, "/images/low-water-pressure-one-faucet-patterns.webp");
+  assert.equal(article.image.width, 1536);
+  assert.equal(article.image.height, 1024);
+  assert.equal(article.image.kind, "conceptual");
+  const image = await stat(new URL("../public/images/low-water-pressure-one-faucet-patterns.webp", import.meta.url));
+  assert.ok(image.size > 0 && image.size < 200_000);
+  for (const publisher of ["Delta Faucet", "Moen", "Kohler"]) assert.ok(article.sources.some((source) => source.publisher === publisher), publisher);
+  assert.ok(article.related_articles.includes("sediment-in-water"));
+  assert.ok(article.related_articles.includes("shower-water-pulsing"));
+  assert.ok(article.related_articles.includes("sink-leaking-from-drain"));
+  assert.ok(sediment.related_articles.includes(article.slug));
+  assert.ok(sediment.body_sections.some((section) => section.link?.href === "/plumbing/low-water-pressure-one-faucet/"));
+  const body = JSON.stringify(article.body_sections);
+  assert.match(body, /Low flow is not automatically low pressure/i);
+  assert.match(body, /Do not force a stiff valve/i);
+  assert.match(body, /Do not open a pressurized faucet/i);
+  assert.match(body, /Do not raise whole-house pressure/i);
+  assert.match(body, /temperature alone does not prove the cartridge failed/i);
+  assert.doesNotMatch(body, /always means low pressure|replace the faucet because it is old|remove (?:the )?(?:flow )?restrictor permanently|turn every valve counterclockwise until it stops/i);
 });

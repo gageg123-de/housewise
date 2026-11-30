@@ -1466,3 +1466,42 @@ test("furnace cold-air Finder and search preserve no-start, short-cycle, odor, a
     "furnace burning smell",
   ]) assert.notEqual(searchArticles(registry, query)[0]?.slug, "furnace-blowing-cold-air", query);
 });
+
+test("single-faucet low-flow Finder and search preserve shower, sediment, leak, bill, and whole-house ownership", () => {
+  for (const location of ["bathroom", "kitchen"]) {
+    assert.ok(getFinderSymptomOptions(location).some((item) => item.value === "one-faucet-low-flow"), location);
+    assert.deepEqual(rankFinderArticles(registry, location, "one-faucet-low-flow").map((item) => item.article.slug), ["low-water-pressure-one-faucet"], location);
+  }
+  for (const location of ["yard", "bedroom", "living-area", "garage", "laundry", "attic", "basement", "whole-house", "exterior"]) {
+    assert.ok(!getFinderSymptomOptions(location).some((item) => item.value === "one-faucet-low-flow"), location);
+  }
+
+  const positives = [
+    "why is my water pressure low at just one faucet",
+    "low water pressure one faucet",
+    "why does only one faucet have low pressure",
+    "weak water flow from kitchen faucet",
+    "bathroom faucet barely running",
+    "low hot water pressure at one sink",
+    "low cold water pressure at one sink",
+    "faucet water pressure suddenly dropped",
+    "faucet still has low pressure after cleaning aerator",
+    "kitchen faucet low flow",
+    "bathroom faucet low pressure",
+    "one faucet barely has water",
+    "pull down faucet low flow",
+  ];
+  for (const query of positives) assert.equal(searchArticles(registry, query)[0]?.slug, "low-water-pressure-one-faucet", query);
+
+  const neighbors = [
+    ["shower water pulsing", "shower-water-pulsing"],
+    ["sediment in water", "sediment-in-water"],
+    ["sediment in bath water", "sediment-in-bath-water"],
+    ["sink drain leaking", "sink-leaking-from-drain"],
+    ["water bill suddenly high", "water-bill-suddenly-high"],
+  ];
+  for (const [query, slug] of neighbors) assert.equal(searchArticles(registry, query)[0]?.slug, slug, query);
+  for (const query of ["whole house low water pressure", "all faucets low pressure", "several fixtures have weak water flow", "faucet leaking"]) {
+    assert.notEqual(searchArticles(registry, query)[0]?.slug, "low-water-pressure-one-faucet", query);
+  }
+});

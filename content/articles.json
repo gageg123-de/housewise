@@ -10903,7 +10903,7 @@
     "system": "plumbing",
     "content_type": "diagnostic-guide",
     "published_date": "2026-10-16",
-    "updated_date": "2026-10-16",
+    "updated_date": "2026-11-30",
     "reviewed_date": null,
     "author": "My House Is Doing What?",
     "reading_time": 11,
@@ -10914,7 +10914,7 @@
     "likely_causes": ["Debris or deterioration at one faucet, aerator, connector, or local branch", "Scale, sediment, corrosion products, or component material in the hot-water system", "Material disturbed in household piping after a shutoff, repair, or pressure change", "Sediment mobilized by public water-main work, hydrant use, a main break, or another distribution event", "Sand or sediment entering a private-well system", "A water-quality change that requires utility, health-authority, laboratory, or professional evaluation"],
     "safe_checks": ["Compare the affected fixture with other fixtures in the home.", "Collect separate cold- and hot-water samples in clean light-colored containers without tasting them.", "Note when the change began and whether utility work, a shutoff, plumbing work, flooding, or well work occurred.", "Describe approximate color, texture, settling, cloudiness, and odor without naming the material.", "Check official water-supplier notices and identify whether the home uses public water or a private well.", "Photograph recurring particles and collect a sample only when the utility, laboratory, or professional provides instructions.", "Follow any boil-water, do-not-drink, or do-not-use advisory exactly."],
     "professional_help": "Contact the water supplier for a sudden or persistent multi-fixture public-water change, especially after system work or with discoloration. Use a plumber for a recurring fixture-local, hot-water-only, or house-plumbing pattern. Use a qualified well professional and certified drinking-water laboratory for persistent sand or sediment, a changed well condition, flooding, repairs, or suspected contamination. Follow health-authority or utility instructions when safety is uncertain; appearance alone cannot establish potability.",
-    "related_articles": ["sediment-in-bath-water", "water-under-water-heater"],
+    "related_articles": ["sediment-in-bath-water", "low-water-pressure-one-faucet", "water-under-water-heater"],
     "image": {
       "src": "/images/sediment-in-water-source-patterns.webp",
       "width": 1536,
@@ -10947,7 +10947,8 @@
       {
         "id": "one-faucet",
         "heading": "What if sediment comes from only one faucet?",
-        "paragraphs": ["When every comparable fixture runs clear, the outlet, aerator or screen, fixture cartridge, flexible connector, shutoff area, or nearby branch becomes more relevant. A screen can trap material that arrived from upstream, so finding particles there still does not prove the faucet created them.", "You can compare another fixture and observe the accessible outlet. If the aerator is a normal removable user-service part and its manufacturer instructions are available, inspection may be reasonable with the faucet off. Do not force a seized part, dismantle a valve, open pressurized piping, or turn the article into a fixture-repair experiment. Persistent debris, damaged parts, or an uncertain source belongs with a plumber." ]
+        "paragraphs": ["When every comparable fixture runs clear, the outlet, aerator or screen, fixture cartridge, flexible connector, shutoff area, or nearby branch becomes more relevant. A screen can trap material that arrived from upstream, so finding particles there still does not prove the faucet created them.", "You can compare another fixture and observe the accessible outlet. If the aerator is a normal removable user-service part and its manufacturer instructions are available, inspection may be reasonable with the faucet off. Do not force a seized part, dismantle a valve, open pressurized piping, or turn the article into a fixture-repair experiment. Persistent debris, damaged parts, or an uncertain source belongs with a plumber." ],
+        "link": {"before": "If the main symptom is weak delivery rather than visible particles, use ", "label": "Why Is My Water Pressure Low at Just One Faucet?", "href": "/plumbing/low-water-pressure-one-faucet/", "after": " for the separate fixture-scope, hot-versus-cold, aerator, and supply-path diagnosis."}
       },
       {
         "id": "bath-specific",
@@ -14785,6 +14786,246 @@
       { "title": "Fan Settings on the ecobee Thermostat", "publisher": "ecobee", "url": "https://support.ecobee.com/s/articles/How-to-control-your-HVAC-system-s-fan-with-your-ecobee-thermostat?language=en_US" },
       { "title": "Carbon Monoxide Fact Sheet", "publisher": "U.S. Consumer Product Safety Commission", "url": "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet" },
       { "title": "Recognizing and Responding to Pipeline Emergencies", "publisher": "Pipeline and Hazardous Materials Safety Administration", "url": "https://primis.phmsa.dot.gov/stakeholder-comms/emergencyresponse/" }
+    ]
+  },
+  {
+    "title": "Why Is My Water Pressure Low at Just One Faucet?",
+    "slug": "low-water-pressure-one-faucet",
+    "description": "Only one faucet has weak water flow? Compare other fixtures, hot and cold sides, the aerator, shutoff valves, hoses, and faucet parts safely.",
+    "primary_category": "plumbing",
+    "secondary_categories": [],
+    "symptoms": [
+      "water-pressure",
+      "plumbing-behavior"
+    ],
+    "room_or_location": [
+      "bathroom",
+      "kitchen"
+    ],
+    "system": "plumbing",
+    "content_type": "diagnostic-guide",
+    "published_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "reviewed_date": null,
+    "author": "My House Is Doing What?",
+    "reading_time": 8,
+    "featured_status": true,
+    "search_keywords": [
+      "why is my water pressure low at just one faucet",
+      "low water pressure one faucet",
+      "why does only one faucet have low pressure",
+      "weak water flow from kitchen faucet",
+      "bathroom faucet barely running",
+      "low hot water pressure at one sink",
+      "low cold water pressure at one sink",
+      "faucet water pressure suddenly dropped",
+      "faucet still has low pressure after cleaning aerator",
+      "kitchen faucet low flow",
+      "bathroom faucet low pressure",
+      "one faucet barely has water",
+      "clogged faucet aerator low flow",
+      "faucet cartridge restricting flow",
+      "pull down faucet low flow"
+    ],
+    "target_search_intent": "Help a homeowner whose one kitchen or bathroom faucet has weak flow while other fixtures work normally distinguish an outlet, hot-side, cold-side, supply, spray-head, or faucet-internal restriction from a broader household water-pressure problem, then choose safe model-specific maintenance or qualified plumbing service.",
+    "direct_answer": "If only one faucet has weak flow while comparable fixtures work normally, a restriction at that faucet or its local supply path is usually more relevant than a whole-house pressure problem. A clogged aerator, debris disturbed after plumbing work, a partly closed or deteriorated shutoff valve, a kinked connector, a restricted spray head, or a faucet cartridge can all reduce delivered flow. First compare another fixture, then test the affected faucet on cold and hot separately. Inspect only normal accessible components. Do not force a seized aerator or valve, disconnect a pressurized hose, or replace the faucet before identifying whether both temperature paths or only one side is affected.",
+    "likely_causes": [
+      "Debris or mineral deposits restricting a removable aerator or outlet screen",
+      "A partly closed, deteriorated, or internally restricted under-sink shutoff valve",
+      "A visibly kinked, crushed, damaged, or internally restricted supply connector",
+      "Debris or wear affecting a model-specific faucet cartridge or valve path",
+      "A restricted pull-down spray head, screen, hose, diverter, filter, or check valve on an applicable faucet",
+      "A hot-side or cold-side restriction before water reaches the mixing point",
+      "Material disturbed by a recent water shutoff, faucet installation, or plumbing repair",
+      "A broader supply condition when several fixtures are also weak"
+    ],
+    "safe_checks": [
+      "Compare the affected faucet with at least one nearby fixture using the same temperature.",
+      "Run cold and hot separately and record whether one side or both sides are weak.",
+      "Observe the stream for reduced volume, uneven spray, or a change after recent plumbing work.",
+      "Identify the faucet manufacturer and model before removing any user-serviceable part.",
+      "Inspect a removable aerator only when the model instructions identify it as homeowner-serviceable.",
+      "Look without disconnecting anything for a partly positioned valve, visible hose kink, corrosion, or leakage beneath the sink.",
+      "Stop using the faucet and address water promptly if a valve, connector, cabinet, wall, or floor begins leaking."
+    ],
+    "professional_help": "Call a plumber when the aerator is not designed for easy service, a shutoff valve is seized, corroded, or leaking, a connector is damaged, one temperature path stays weak, internal cartridge or supply testing is needed, flow repeatedly drops, or several fixtures are affected. Keep pressurized connections intact unless the water is safely isolated and the exact manufacturer procedure is understood. For active leakage, stop faucet use and use only a familiar, safely operating fixture or building shutoff when appropriate; do not force an old valve. Water near electrical equipment requires avoiding the wet area and obtaining prompt qualified help.",
+    "related_articles": [
+      "sediment-in-water",
+      "shower-water-pulsing",
+      "sink-leaking-from-drain"
+    ],
+    "image": {
+      "src": "/images/low-water-pressure-one-faucet-patterns.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Four-panel conceptual guide comparing one weak faucet with another normal fixture, a debris-restricted aerator, a hot-side restriction with normal cold flow, and weak flow at several fixtures.",
+      "caption": "Conceptual guide: Compare fixture scope and hot versus cold flow before choosing a repair. The illustrations show possible restriction patterns, not a literal piping layout or a confirmed failed part.",
+      "kind": "conceptual",
+      "after_section": "scope-patterns"
+    },
+    "body_sections": [
+      {
+        "id": "scope-patterns",
+        "heading": "First, determine whether the low flow is isolated",
+        "paragraphs": [
+          "Start with comparisons, not parts. Use another sink or shower and compare like with like: cold water with cold water, then hot with hot. Note whether the affected faucet changed suddenly, declined gradually, or became weak after a shutoff, repair, or installation. A pull-down faucet also deserves a comparison between its normal stream and spray modes.",
+          "One weak faucet makes a local outlet, faucet, connector, or branch more relevant. Several weak fixtures move the investigation upstream. These patterns narrow the next step; they do not identify a failed component by themselves."
+        ],
+        "table": {
+          "headers": [
+            "What you notice",
+            "What becomes more relevant",
+            "Reasonable next step"
+          ],
+          "rows": [
+            [
+              "One faucet is weak; other fixtures are normal",
+              "A local faucet or supply-path restriction",
+              "Compare hot and cold, then inspect only accessible components"
+            ],
+            [
+              "Both hot and cold are weak at that faucet",
+              "The aerator, shared outlet, spray assembly, or mixed-water path",
+              "Check the model and inspect a serviceable aerator or spray head"
+            ],
+            [
+              "Only hot water is weak",
+              "The hot-side valve, connector, cartridge path, or a broader hot-water issue",
+              "Compare hot flow at another fixture before servicing this faucet"
+            ],
+            [
+              "Only cold water is weak",
+              "The cold-side valve, connector, or faucet path",
+              "Compare cold flow elsewhere and note visible under-sink conditions"
+            ],
+            [
+              "A pull-down or pull-out faucet is weak",
+              "A spray-head screen, hose, diverter, filter, or faucet component",
+              "Use the exact manufacturer's troubleshooting instructions"
+            ],
+            [
+              "Several fixtures are weak",
+              "A broader supply, pressure, treatment, or piping condition",
+              "Stop treating this as a one-faucet problem"
+            ]
+          ]
+        },
+        "callout": {
+          "title": "Low flow is not automatically low pressure",
+          "text": "Pressure is the force available in the supply; flow is the amount delivered over time. A small local restriction can reduce faucet flow even when pressure elsewhere appears normal. Hand-feel cannot measure plumbing pressure."
+        }
+      },
+      {
+        "id": "aerator",
+        "heading": "Could the faucet aerator be clogged?",
+        "paragraphs": [
+          "An aerator is the small outlet assembly that shapes the stream and limits flow on many faucets. Debris or mineral deposits can reduce its open area, producing a weak, uneven, or angled stream. Delta, Moen, and Kohler troubleshooting material all identify outlet debris as a possible low-flow cause, but faucet designs differ: some aerators unscrew by hand, some require a supplied key, and some are hidden or integrated.",
+          "First identify the model and confirm that the aerator is a user-serviceable part. Close the faucet, cover the drain so small pieces cannot disappear, and follow the manufacturer's removal direction. Do not assume every aerator loosens counterclockwise from the homeowner's viewing angle. Inspect for visible debris, preserve the order of screens and gaskets, use only the approved cleaning method, reinstall by hand as directed, and check for leakage. Do not force a seized part, scratch the finish with bare pliers, use an unapproved chemical, or remove a required flow-regulating component permanently."
+        ],
+        "callout": {
+          "title": "Aerator cleaning is a screen, not a guarantee",
+          "text": "If flow stays weak after correct aerator service—or the faucet has no removable aerator—the restriction may be in the spray assembly, cartridge, connector, shutoff valve, or upstream supply. Replacing the entire faucet is not the automatic next step."
+        }
+      },
+      {
+        "id": "hot-versus-cold",
+        "heading": "Is only the hot or cold side weak?",
+        "paragraphs": [
+          "Temperature-specific flow is one of the most useful clues. If hot and cold are both weak, a component shared after mixing—such as the aerator, outlet, or spray head—fits better than a restriction unique to one inlet. If only hot is weak, compare hot water at another sink. Normal hot flow elsewhere keeps attention near this faucet; weak hot flow at several fixtures broadens the question to hot-water distribution or equipment.",
+          "Use the same logic for cold water. A partly closed or restricted cold stop, kinked connector, or faucet-internal cold path is possible when only this faucet's cold side is weak. Manufacturer troubleshooting may name a cartridge for a particular model, but temperature alone does not prove the cartridge failed."
+        ]
+      },
+      {
+        "id": "shutoffs-and-connectors",
+        "heading": "Could a shutoff valve or supply hose restrict flow?",
+        "paragraphs": [
+          "Under-sink shutoff valves control the hot and cold supplies. After plumbing work, one may have been left partly positioned. Valve designs vary: some turn several rotations, some use a quarter turn, and older stops can be internally restricted even when the handle position looks normal. A flexible connector can also be visibly kinked or crushed beneath stored items.",
+          "Observe without disconnecting anything. Look for an obvious hose kink, a handle left between its normal positions, corrosion, mineral tracks, dampness, or cabinet damage. Do not force a stiff valve, repeatedly cycle a corroded stop, twist a connector, or assume a valve must turn counterclockwise until it stops. A seized or leaking valve can turn a flow complaint into water damage; use a plumber when its condition or operation is uncertain."
+        ],
+        "link": {
+          "before": "If water is appearing below the sink, use ",
+          "label": "Why Is My Sink Leaking From the Drain?",
+          "href": "/plumbing/sink-leaking-from-drain/",
+          "after": " to distinguish drainage-side leakage from faucet or supply-side water before deciding what is wet."
+        }
+      },
+      {
+        "id": "cartridge",
+        "heading": "Can a faucet cartridge reduce water flow?",
+        "paragraphs": [
+          "Yes. A cartridge or valve assembly controls one or both inlet paths on many faucets. Debris, scale, wear, or an internal fault can affect delivered flow, but cartridge construction and symptoms vary widely. Some two-handle faucets use separate hot and cold components; a single-handle faucet may mix both supplies through one assembly.",
+          "Identify the exact faucet before buying a part. A cartridge diagnosis may require isolating water, opening the faucet, inspecting model-specific filters, or testing flow at separated connections. Those are not universal homeowner checks. Do not open a pressurized faucet, substitute a look-alike cartridge, or assume that cleaning the aerator automatically proves the cartridge is next."
+        ]
+      },
+      {
+        "id": "pull-down",
+        "heading": "What changes with a pull-down or filtered faucet?",
+        "paragraphs": [
+          "Pull-down and pull-out kitchen faucets add components to the flow path. Depending on the model, a screen washer, spray wand, hose, diverter, check valve, control box, or integrated filter can restrict one mode or the entire outlet. A hose can also kink as the wand moves or as items beneath the sink press against it.",
+          "Compare spray modes and inspect only visible hose routing. Then use the manufacturer and model number to find the correct troubleshooting sequence. Do not detach a pressurized hose, defeat a check valve, remove a required flow regulator, or apply one brand's spray-head procedure to another faucet. Replace an integrated filter only according to its specified interval and instructions; a filter is not present on every faucet."
+        ]
+      },
+      {
+        "id": "after-plumbing-work",
+        "heading": "Why can faucet flow drop after plumbing work?",
+        "paragraphs": [
+          "Turning water off and restoring it after a repair or installation can disturb material in supply piping. Manufacturer guidance documents that debris may then collect at an aerator, spray head, cartridge, or another narrow passage. That timing makes debris plausible, but it does not prove where the restriction is.",
+          "If only one faucet changed, start with its model-approved outlet checks. If several fixtures changed after the same interruption, contact the contractor, utility, or plumber rather than dismantling each faucet."
+        ],
+        "link": {
+          "before": "If visible particles are the main symptom, use ",
+          "label": "Why Is There Sediment in My Water?",
+          "href": "/plumbing/sediment-in-water/",
+          "after": " for the separate one-fixture, hot-only, and multi-fixture water-quality comparison."
+        }
+      },
+      {
+        "id": "safe-checks",
+        "heading": "What can you safely check before calling a plumber?",
+        "bullets": [
+          "Confirm that one faucet—not several fixtures—has the problem.",
+          "Compare cold and hot separately at the affected faucet and another fixture.",
+          "Record whether the change was sudden, gradual, or followed plumbing or utility work.",
+          "Identify the faucet manufacturer and model from documentation or accessible markings.",
+          "Inspect a model-approved removable aerator or spray head without forcing it.",
+          "Look for visible hose kinks, valve position changes, corrosion, or leakage without disconnecting pressurized parts.",
+          "Stop and arrange service when the next step requires internal faucet, valve, connector, or hidden-piping work."
+        ],
+        "callout": {
+          "title": "Keep the diagnosis noninvasive",
+          "text": "Do not raise whole-house pressure, force shutoff valves, disconnect supply hoses, open pressurized faucet bodies, drill flow components, remove required restrictors, or use aggressive chemicals to solve a single-faucet symptom."
+        }
+      },
+      {
+        "id": "professional-help",
+        "heading": "When should you call a plumber?",
+        "paragraphs": [
+          "Call when model-approved aerator or spray-head maintenance does not restore normal flow; a valve is seized, corroded, or leaking; a connector is damaged; one temperature path remains weak; an internal cartridge or supply test is required; or the low flow repeatedly returns. Several affected fixtures, unexplained pressure changes, well-system symptoms, or a broader hot-water pattern also move the diagnosis beyond one faucet.",
+          "Active leakage changes the priority. Stop using the faucet, move belongings away, and use only a familiar shutoff that operates safely. Do not force an old valve. Water near receptacles, appliances, or other energized equipment requires staying clear of the wet area and obtaining prompt plumbing and electrical help. A plumber can measure pressure and flow, isolate the hot and cold paths, inspect the stop and connector, and use the correct faucet parts without guessing from stream appearance."
+        ],
+        "link": {
+          "before": "If the flow repeatedly becomes stronger and weaker rather than staying consistently low, compare that different symptom in ",
+          "label": "Why Does My Shower Water Pulse?",
+          "href": "/plumbing/shower-water-pulsing/",
+          "after": "."
+        }
+      },
+      {
+        "id": "bottom-line",
+        "heading": "Bottom line",
+        "paragraphs": [
+          "Weak flow at one faucet usually calls for a local comparison before a whole-house pressure diagnosis. Check fixture scope, then hot versus cold, then only manufacturer-approved accessible components such as a removable aerator or visible hose routing.",
+          "Do not replace the faucet merely because it is old or because aerator cleaning did not help. A shutoff, connector, cartridge, spray assembly, or broader supply path may be the real restriction. Keep pressurized plumbing intact and use a plumber when the next diagnostic step is internal, seized, leaking, or uncertain."
+        ]
+      }
+    ],
+    "sources": [
+      { "title": "Why Does My Faucet Have Low Water Pressure?", "publisher": "Delta Faucet", "url": "https://www.deltafaucet.com/node/971" },
+      { "title": "How to Fix Your Flow", "publisher": "Delta Faucet", "url": "https://www.deltafaucet.com/il/home-improvement-101/how-fix-your-flow" },
+      { "title": "Kitchen Faucet: Low Flow", "publisher": "Moen", "url": "https://solutions.moen.com/Article_Library/Kitchen_Faucet:_Low_Flow" },
+      { "title": "Bathroom Faucet: Low Flow", "publisher": "Moen", "url": "https://solutions.moen.com/Article_Library/Bathroom_Faucet:_Low_Flow" },
+      { "title": "Low Water Flow from Spout—Only Hot or Cold Water on Sink Faucets", "publisher": "Moen", "url": "https://solutions.moen.com/FAQ%27s/FAQ%27s-Troubleshooting/General/Low_water_flow_from_spout-_ONLY_hot_or_cold_water_on_sink_faucets" },
+      { "title": "Low Flow from Hot and Cold Water", "publisher": "Kohler", "url": "https://assist.kohler.com/en/kitchen-faucets/Low-Flow-from-Hot-and-Cold-Water" }
     ]
   }
 ]

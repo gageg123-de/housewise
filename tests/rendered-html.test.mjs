@@ -1529,3 +1529,32 @@ test("furnace cold-air guide renders timing, thermostat, safety-control, heat-pu
   const reciprocal = await render("/hvac/furnace-smells-like-burning");
   assert.match(await reciprocal.text(), /href="\/hvac\/furnace-blowing-cold-air\/"/);
 });
+
+test("single-faucet low-flow guide renders fixture-scope diagnosis, visual, schema, hub, and reciprocal routing", async () => {
+  const response = await render("/plumbing/low-water-pressure-one-faucet");
+  const html = await response.text();
+  assert.equal(response.status, 200);
+  assert.match(html, /<title>Why Is My Water Pressure Low at Just One Faucet\? \| My House Is Doing What\?<\/title>/);
+  assert.match(html, /<h1[^>]*>Why Is My Water Pressure Low at Just One Faucet\?<\/h1>/);
+  assert.match(html, /https:\/\/myhouseisdoingwhat\.com\/plumbing\/low-water-pressure-one-faucet\//);
+  assert.match(html, /First, determine whether the low flow is isolated/);
+  assert.match(html, /Low flow is not automatically low pressure/);
+  assert.match(html, /Could the faucet aerator be clogged\?/);
+  assert.match(html, /Is only the hot or cold side weak\?/);
+  assert.match(html, /Could a shutoff valve or supply hose restrict flow\?/);
+  assert.match(html, /What can you safely check before calling a plumber\?/);
+  assert.match(html, /href="\/plumbing\/sediment-in-water\/"/);
+  assert.match(html, /href="\/plumbing\/shower-water-pulsing\/"/);
+  assert.match(html, /href="\/plumbing\/sink-leaking-from-drain\/"/);
+  assert.match(html, /src="\/images\/low-water-pressure-one-faucet-patterns\.webp"/);
+  assert.match(html, /width="1536" height="1024"/);
+  assert.match(html, /https:\/\/myhouseisdoingwhat\.com\/images\/low-water-pressure-one-faucet-patterns\.webp/);
+  assert.match(html, /"@type":"Article"/);
+  assert.match(html, /"@type":"BreadcrumbList"/);
+  assert.doesNotMatch(html, /FAQPage|SearchAction|github\.io|chatgpt\.site/);
+
+  const hub = await render("/plumbing");
+  assert.match(await hub.text(), /href="\/plumbing\/low-water-pressure-one-faucet\/"/);
+  const reciprocal = await render("/plumbing/sediment-in-water");
+  assert.match(await reciprocal.text(), /href="\/plumbing\/low-water-pressure-one-faucet\/"/);
+});
