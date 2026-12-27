@@ -166,6 +166,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .rail-card span { color: var(--muted); }
 .ad-slot { min-height: 250px; display: none; place-items: center; border: 1px dashed #bbc4bf; color: var(--muted); font-size: 11px; text-align: center; }
 .legal { padding: 60px 24px 90px; }
+.legal section:first-child h2 { margin-top: 0; }
+.legal a { color: var(--green-dark); text-decoration: underline; text-underline-offset: 3px; }
+.legal .contact-email {
+  display: inline-block;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 10px 0;
+  font-size: clamp(14px, 3.8vw, 20px);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
 .not-found { max-width: 850px; min-height: 60vh; margin: auto; padding: 110px 24px; }
 .not-found h1 { font-size: clamp(48px, 7vw, 76px); }
 .not-found > p:not(.eyebrow) { max-width: 620px; color: var(--muted); font-size: 18px; }

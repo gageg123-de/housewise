@@ -72,6 +72,34 @@ test("404 has distinct noindex metadata and no homepage canonical", async () => 
   assert.doesNotMatch(html, /rel="canonical"/);
 });
 
+test("trust pages publish accurate disclosures, contact links and indexable metadata", async () => {
+  const email = "contact.myhouseisdoingwhat@proton.me";
+  const pages = {};
+  for (const slug of ["contact", "privacy", "about"]) {
+    const response = await render("/" + slug);
+    assert.equal(response.status, 200);
+    const html = await response.text();
+    assert.ok(html.includes('rel="canonical" href="https://myhouseisdoingwhat.com/' + slug + '/"'));
+    assert.doesNotMatch(html.match(/<title>.*?<\/title>/)[0], /My House Is Doing What\? .*My House Is Doing What\?/);
+    assert.doesNotMatch(html, /noindex|before launch|starter privacy|not yet been configured|before tracking or ads launch/i);
+    assert.match(html, /<footer[^>]*>.*?href="\/contact\/"/s);
+    pages[slug] = html.split("<main")[1].split("</main>")[0];
+  }
+  for (const page of [pages.contact, pages.privacy]) {
+    assert.ok(page.includes('href="mailto:' + email + '">' + email + '</a>'));
+  }
+  assert.match(pages.contact, /<h1>Contact My House Is Doing What\?<\/h1>/);
+  assert.match(pages.contact, /Email is not monitored for emergencies/);
+  assert.doesNotMatch(pages.contact, /<form\b/);
+  for (const phrase of ["Cloudflare Web Analytics", "cf_clearance", "GitHub Pages", "Proton Mail", "currently serves no ads", "1348695", "10502938", "technologies/partner-sites"]) {
+    assert.ok(pages.privacy.includes(phrase), phrase);
+  }
+  assert.match(pages.about, /independently operated/);
+  assert.match(pages.about, /inside sales and plumbing supply products/);
+  assert.match(pages.about, /href="\/editorial-policy\/"/);
+  assert.match(pages.about, /href="\/contact\/"/);
+});
+
 test("editorial policy explains sourcing, review status, and original visual checks", async () => {
   const response = await render("/editorial-policy"); const html = await response.text();
   assert.equal(response.status, 200);
