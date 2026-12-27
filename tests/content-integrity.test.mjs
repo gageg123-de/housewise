@@ -316,13 +316,16 @@ test("toilet-to-toilet flush interaction guide owns the known-trigger water-leve
   const protectedTopics = topics.split(/\r?\n/).filter((row) => /^(Sink gurgles when washer drains|Tub backs up when toilet flushes),/.test(row));
   assert.ok(article && random);
   assert.equal(article.published_date, "2026-08-28");
-  assert.equal(article.updated_date, "2026-11-03");
+  assert.equal(article.updated_date, "2026-12-27");
   assert.ok(topic?.includes(",published,") && topic.includes("/plumbing/toilet-water-rises-when-another-toilet-flushes/"));
   assert.ok(protectedTopics.length >= 2);
   assert.ok(protectedTopics.every((row) => row.includes(",planned,")));
   assert.match(article.target_search_intent, /flushing one toilet can make another toilet's bowl water rise/i);
-  assert.ok(article.body_sections.some((section) => section.id === "what-rise-means" && section.table?.rows.length === 6));
-  assert.ok(article.body_sections.some((section) => section.id === "common-causes" && section.causes?.length === 6));
+  assert.equal(article.body_sections[0].id, "what-rise-means");
+  assert.equal(article.body_sections[0].table.rows.length, 6);
+  assert.match(article.body_sections[0].table.rows[3][1], /Stop water use.*urgent/);
+  assert.deepEqual(article.body_sections.find(s => s.id === "common-causes").causes.map(c => c.heading),
+    ["The second toilet or a shared branch", "A restriction beyond both toilets", "Pressure at the bowl’s water seal", "Septic or public sewer conditions"]);
   assert.ok(article.body_sections.some((section) => section.id === "timing-clues" && section.table?.rows.length === 5));
   assert.ok(article.body_sections.some((section) => section.id === "stop-using-fixtures" && section.callout));
   assert.ok(article.body_sections.some((section) => section.link?.href === "/plumbing/toilet-gurgles-randomly/"));
@@ -341,14 +344,17 @@ test("toilet-triggered shower gurgling guide stays distinct from sound-only, tub
   const futureTopics = topics.split(/\r?\n/).filter((row) => /^(Tub backs up when toilet flushes|Sink gurgles when washer drains),/.test(row));
   assert.ok(article && toiletRise);
   assert.equal(article.published_date, "2026-08-30");
-  assert.equal(article.updated_date, "2026-10-25");
+  assert.equal(article.updated_date, "2026-12-27");
   assert.ok(topic?.includes(",published,") && topic.includes("/plumbing/shower-drain-gurgles-when-toilet-flushes/"));
   assert.equal(futureTopics.length, 2);
   assert.ok(futureTopics.every((row) => row.includes(",planned,")));
   assert.match(article.target_search_intent, /toilet flush can make a shower or tub drain gurgle/i);
   assert.ok(article.body_sections.some((section) => section.id === "why-shower-gurgles"));
-  assert.ok(article.body_sections.some((section) => section.id === "sound-or-water" && section.table?.rows.length === 5));
-  assert.ok(article.body_sections.some((section) => section.id === "common-causes" && section.causes?.length === 7));
+  assert.equal(article.body_sections[0].id, "sound-or-water");
+  assert.equal(article.body_sections[0].table.rows.length, 5);
+  assert.match(article.body_sections[0].table.rows[4][1], /Stop water use.*urgent/);
+  assert.deepEqual(article.body_sections.find(s => s.id === "common-causes").causes.map(c => c.heading),
+    ["Local or shared bathroom drain", "Farther downstream", "Venting and air pressure", "Septic or public sewer conditions"]);
   assert.ok(article.body_sections.some((section) => section.id === "timing-clues" && section.table?.rows.length === 4));
   assert.ok(article.body_sections.some((section) => section.id === "urgent-warning" && section.callout));
   assert.ok(article.body_sections.some((section) => section.links?.some((link) => link.href === "/plumbing/toilet-water-rises-when-another-toilet-flushes/")));
@@ -1628,7 +1634,11 @@ test("one-outlet power-loss guide separates the visible dead receptacle from the
   const wholeHouse = topics.split(/\r?\n/).find((row) => row.startsWith("Whole house has no power,"));
   assert.ok(article && room);
   assert.equal(article.published_date, "2026-10-03");
-  assert.equal(article.updated_date, "2026-10-04");
+  assert.equal(article.updated_date, "2026-12-27");
+  assert.equal(article.body_sections[0].id, "device-or-outlet");
+  assert.match(article.body_sections[0].paragraphs[0], /Stop before touching.*emergency services/);
+  assert.equal(article.body_sections[0].bullets.length, 5);
+  assert.match(article.body_sections[0].bullets[2], /Stop if it won’t reset or trips again/);
   assert.equal(article.reviewed_date, null);
   assert.equal(article.primary_category, "electrical");
   assert.equal(article.content_type, "diagnostic-guide");

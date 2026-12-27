@@ -231,6 +231,7 @@ test("shower drain gurgling guide renders trap distinctions, backup safety, sche
   assert.match(html, /<title>Why Does My Shower Drain Gurgle When the Toilet Flushes\? \| My House Is Doing What\?<\/title>/);
   assert.match(html, /https:\/\/myhouseisdoingwhat\.com\/plumbing\/shower-drain-gurgles-when-toilet-flushes\//);
   assert.match(html, /Why the shower drain makes the sound/);
+  assert.match(html, /id="sound-or-water"[^>]*>What happens at the shower drain when you flush\?.*?What to do next.*?id="why-shower-gurgles"/s);
   assert.match(html, /Sewage in the shower is a backup, not a sound test/);
   assert.match(html, /href="\/plumbing\/toilet-water-rises-when-another-toilet-flushes\/"/);
   assert.match(html, /href="\/plumbing\/toilet-gurgles-randomly\/"/);
@@ -268,7 +269,7 @@ test("toilet flush interaction guide renders known-trigger distinctions, safety,
   assert.equal(response.status, 200);
   assert.match(html, /<title>Why Does My Toilet Water Rise When Another Toilet Flushes\? \| My House Is Doing What\?<\/title>/);
   assert.match(html, /https:\/\/myhouseisdoingwhat\.com\/plumbing\/toilet-water-rises-when-another-toilet-flushes\//);
-  assert.match(html, /What does “the water rises” actually look like\?/);
+  assert.match(html, /id="what-rise-means"[^>]*>What does the second toilet actually do\?.*?What to do next.*?id="shared-path"/s);
   assert.match(html, /Sewage or rising wastewater is not a test condition/);
   assert.match(html, /href="\/plumbing\/toilet-gurgles-randomly\/"/);
   assert.match(html, /href="\/plumbing\/toilet-bubbles-when-washer-drains\/"/);
@@ -1058,7 +1059,7 @@ test("one-outlet power-loss guide renders switch, GFCI, breaker, safety, schema,
   assert.equal(response.status, 200);
   assert.match(html, /<title>Why Does One Outlet Have No Power\? \| My House Is Doing What\?<\/title>/);
   assert.match(html, /https:\/\/myhouseisdoingwhat\.com\/electrical\/one-outlet-has-no-power\//);
-  assert.match(html, /First: make sure the outlet is actually the problem/);
+  assert.match(html, /One outlet dead\? Start with these safe checks.*?Stop before touching anything.*?1\. Check the device.*?5\. Call an electrician/s);
   assert.match(html, /Is the whole receptacle dead—or only one half\?/);
   assert.match(html, /Could a GFCI somewhere else have tripped\?/);
   assert.match(html, /What if the breaker looks normal\?/);

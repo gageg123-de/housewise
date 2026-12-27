@@ -145,6 +145,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .comparison-table th, .comparison-table td { padding: 14px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .comparison-table thead th { background: var(--sage); color: var(--green-dark); font-size: 13px; }
 .comparison-table tbody th { width: 47%; font-weight: 700; }
+/* Keep the observation and its next step visible together on small screens. */
+@media (max-width: 640px) {
+  :is(#sound-or-water, #what-rise-means) ~ .comparison-table-wrap .comparison-table { min-width: 0; }
+  :is(#sound-or-water, #what-rise-means) ~ .comparison-table-wrap :is(th, td) { padding: 10px; }
+  :is(#sound-or-water, #what-rise-means) ~ .comparison-table-wrap tbody th { width: 36%; }
+}
 .comparison-table tr:last-child th, .comparison-table tr:last-child td { border-bottom: 0; }
 .article-sources { padding-top: 35px; border-top: 1px solid var(--line); }
 .article-sources h2 { font-size: 30px; }

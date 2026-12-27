@@ -861,10 +861,10 @@
   {
     "title": "Why Does My Toilet Water Rise When Another Toilet Flushes?", "slug": "toilet-water-rises-when-another-toilet-flushes", "description": "One toilet's water rises when another flushes? Learn how shared drain restrictions, venting, and backup warning signs help narrow the cause.",
     "primary_category": "plumbing", "secondary_categories": ["bathroom"], "symptoms": ["drainage", "clogging", "noise"], "room_or_location": ["bathroom"], "system": "plumbing", "content_type": "diagnostic-guide",
-    "published_date": "2026-08-28", "updated_date": "2026-11-03", "reviewed_date": null, "author": "My House Is Doing What?", "reading_time": 9, "featured_status": true,
+    "published_date": "2026-08-28", "updated_date": "2026-12-27", "reviewed_date": null, "author": "My House Is Doing What?", "reading_time": 9, "featured_status": true,
     "search_keywords": ["toilet water rises when another toilet flushes", "one toilet affects another toilet", "toilet bubbles when other toilet flushes", "toilet water moves when another toilet flushes", "second toilet rises when first toilet flushes", "toilet water level rises when upstairs toilet flushes"], "target_search_intent": "Explain why flushing one toilet can make another toilet's bowl water rise, bubble, or move, distinguish modest pressure movement from backup warning signs, and help homeowners decide when shared drainage needs professional evaluation.",
-    "direct_answer": "If one toilet's bowl water rises when another toilet flushes, the reacting toilet can be responding to a shared drainage or air-pressure problem—not necessarily a fault in that toilet. A partial restriction in a shared branch or farther-downstream drain is an important possibility, and ineffective venting can also contribute. A slight ripple does not locate the fault, but a pronounced rise, repeated reactions, several slow drains, or water entering a tub, shower, or floor drain can signal a developing backup and deserves prompt plumbing evaluation.",
-    "likely_causes": ["Partial restriction in a shared toilet branch", "Restriction farther downstream in the building drain or private sewer", "Drainage-system pressure changes involving venting", "A localized toilet or nearby branch condition", "Septic-system drainage trouble", "A municipal sewer condition"],
+    "direct_answer": "You flush one toilet and the water rises in a different bowl. The flush can change pressure in a shared drain and move the second toilet’s water. A restriction or poor venting may be involved. If the second bowl rises noticeably, limit water use and call a plumber promptly. If it nears the rim or overflows, stop water use and get urgent help.",
+    "likely_causes": ["The second toilet or a shared branch", "A restriction beyond both toilets", "Pressure at the bowl’s water seal", "Septic or public sewer conditions"],
     "safe_checks": ["Identify which toilet flush triggers the reaction and which toilet responds.", "Note whether the second bowl only ripples, bubbles, rises slightly, or approaches the rim.", "Check nearby tubs, showers, sinks, floor drains, and other toilets for slow drainage or movement.", "Compare same-floor and different-floor fixtures.", "Record whether several flushes or heavy household use make the reaction worse.", "Minimize wastewater use if any fixture begins backing up."],
     "professional_help": "Arrange a plumber when toilet-to-toilet interaction repeats, the responding bowl rises noticeably, several fixtures are slow or noisy, or the symptoms worsen. Stop unnecessary wastewater use and call promptly if a bowl approaches the rim, a tub or shower takes wastewater, sewage appears, or multiple drains back up. A septic provider or sewer utility may be appropriate after the private drainage path is assessed.",
     "related_articles": ["multiple-drains-back-up-at-same-time", "shower-drain-gurgles-when-toilet-flushes", "toilet-gurgles-randomly", "toilet-bubbles-when-washer-drains", "toilet-whistles-after-flushing"],
@@ -879,6 +879,22 @@
     },
     "body_sections": [
       {
+        "id": "what-rise-means",
+        "heading": "What does the second toilet actually do?",
+        "table": {
+          "headers": ["What you notice", "What to do next"],
+          "rows": [
+            ["A slight ripple or shift", "Pressure may have changed. Note which toilet triggered it. Avoid repeat flushes and arrange an inspection if it keeps happening."],
+            ["Bubbles or gurgles", "Air may be passing through the water seal. Note other slow drains and call a plumber if it recurs."],
+            ["A noticeable rise, even if it falls back", "A restriction may be developing. Limit fixture use and arrange prompt plumbing help."],
+            ["Water nears the rim or overflows", "Stop water use and seek urgent plumbing help. Leave both toilets unflushed."],
+            ["Dirty water or sewage enters the bowl", "Stop water use, avoid contact and keep children and pets away. Get urgent help."],
+            ["The second toilet also drains slowly", "Mention both symptoms to a plumber. A local or shared restriction is possible. Don’t flush to check."]
+          ]
+        },
+        "paragraphs": ["The second toilet is the one nobody flushed. Tell the plumber whether its water returned to the usual level, stayed high or fell below normal."]
+      },
+      {
         "id": "shared-path",
         "heading": "Why one toilet can affect another",
         "paragraphs": [
@@ -887,31 +903,13 @@
         ]
       },
       {
-        "id": "what-rise-means",
-        "heading": "What does “the water rises” actually look like?",
-        "table": {
-          "headers": ["What the second toilet does", "How to interpret it"],
-          "rows": [
-            ["The surface ripples or the level shifts slightly", "A modest pressure interaction; compare repetition, other drains, and whether the change is becoming stronger"],
-            ["Bubbles or gurgles rise through the bowl", "Air is passing through the trap water, but the sound does not locate the underlying condition"],
-            ["The water rises noticeably, then falls", "Stronger displacement or temporary downstream resistance; repeated events warrant plumbing evaluation"],
-            ["The water climbs toward the rim", "A potential overflow or backup warning; minimize fixture use and call promptly"],
-            ["Dirty water or sewage enters the bowl", "An active sanitation and backup concern requiring reduced water use, isolation from contact, and professional help"],
-            ["The second toilet also flushes or drains slowly", "A local or shared downstream restriction becomes more plausible"]
-          ]
-        },
-        "paragraphs": ["Avoid declaring every small ripple normal or every movement an emergency. The size of the change, whether it repeats, and what other fixtures do determine the useful response."]
-      },
-      {
         "id": "common-causes",
-        "heading": "Common reasons another toilet makes the bowl rise",
+        "heading": "Why might the second bowl rise?",
         "causes": [
-          { "heading": "The toilets share a partly restricted branch drain", "text": "Nearby toilets may join a common downstream branch. A partial narrowing reduces usable capacity, so the flush from Toilet A can displace water or air toward Toilet B's trap. This is plausible when two nearby bathrooms interact, but a floor plan cannot confirm concealed pipe connections." },
-          { "heading": "A farther-downstream drain or sewer is restricted", "text": "A restriction in the building drain or private sewer can affect toilets and other fixtures on several branches. Multiple slow drains, reactions in more than one bathroom, a low tub or floor drain taking water, repeated backups, or steadily worsening symptoms make a broader restriction more concerning. This article uses those as escalation clues rather than attempting a complete main-sewer diagnosis." },
-          { "heading": "The venting system is not controlling pressure normally", "text": "Plumbing vents admit or release air so trap seals are not exposed to excessive pressure differences during drainage. A restricted, damaged, undersized, or incorrectly arranged vent can contribute to toilet-water movement. Venting is not the automatic answer, and roof access or vent clearing is not a safe homeowner test." },
-          { "heading": "A toilet or nearby branch has a more localized problem", "text": "If only two neighboring toilets react and all other drains remain normal, a local fixture drain, shared branch, or nearby vent arrangement may deserve attention first. The exact branch cannot be diagnosed from bathroom location or bowl movement alone." },
-          { "heading": "The septic system is not accepting wastewater normally", "text": "On a septic property, tank or outlet trouble, pumping-component problems, an overloaded or saturated drainfield, or another downstream condition can coincide with gurgling, slow drains, odors, alarms, wet drainfield areas, or backups. One moving toilet bowl is not proof of septic failure." },
-          { "heading": "A public sewer condition is affecting drainage", "text": "Municipal sewer obstruction, surcharge, or maintenance activity can occasionally affect connected homes. Neighbor reports, utility work, widespread symptoms, or a utility notice are useful context, but homeowners should not assume the city is responsible before the private and public drainage paths are distinguished." }
+          { "heading": "The second toilet or a shared branch", "text": "If the second toilet also drains slowly during ordinary use, its own drain deserves attention. A partly blocked branch shared by both toilets can displace air or water toward the unused bowl. The room layout cannot establish where the drains meet." },
+          { "heading": "A restriction beyond both toilets", "text": "If the lower bowl rises when the upstairs toilet flushes and the lowest tub takes water too, a plumber should check the common building drain or private sewer. Stop water use if wastewater appears." },
+          { "heading": "Pressure at the bowl’s water seal", "text": "A flush can push water up or pull it down. A vent restriction or poor vent arrangement can contribute. Note if the bowl settles below its usual level or a sewer odor follows. Leave vent inspection to a professional." },
+          { "heading": "Septic or public sewer conditions", "text": "A septic alarm, wet drainfield or tank outlet problem adds context to repeated bowl changes. On a public sewer, neighbor reports or utility work may indicate a wider problem. A single rising bowl cannot pinpoint either cause." }
         ]
       },
       {
@@ -1003,10 +1001,10 @@
   {
     "title": "Why Does My Shower Drain Gurgle When the Toilet Flushes?", "slug": "shower-drain-gurgles-when-toilet-flushes", "description": "A shower drain that gurgles when the toilet flushes may be reacting to a shared drain restriction, pressure change, venting issue, or developing sewer problem.",
     "primary_category": "plumbing", "secondary_categories": ["bathroom"], "symptoms": ["noise", "drainage", "clogging"], "room_or_location": ["bathroom"], "system": "plumbing", "content_type": "diagnostic-guide",
-    "published_date": "2026-08-30", "updated_date": "2026-10-25", "reviewed_date": null, "author": "My House Is Doing What?", "reading_time": 9, "featured_status": true,
+    "published_date": "2026-08-30", "updated_date": "2026-12-27", "reviewed_date": null, "author": "My House Is Doing What?", "reading_time": 9, "featured_status": true,
     "search_keywords": ["shower drain gurgles when toilet flushes", "shower gurgles when toilet flushes", "tub drain gurgles when toilet flushes", "shower drain bubbles when toilet flushes", "toilet flush makes shower drain gurgle", "bath drain gurgles when toilet flushes"], "target_search_intent": "Explain why a toilet flush can make a shower or tub drain gurgle, distinguish pressure noise from visible wastewater backup, and help homeowners identify when a shared drain, venting, sewer, or septic condition needs professional evaluation.",
-    "direct_answer": "A toilet and nearby shower often connect to shared drainage and venting paths somewhere downstream. When the toilet sends a concentrated flow through that system, a partial restriction or abnormal pressure change can move air through the shower's water-filled trap and create a gurgle, bubble, or glug. Ineffective venting can contribute, but the sound alone does not prove a vent blockage or identify the affected pipe. If water rises in the shower, dirty water appears, several fixtures slow down, or the pattern is worsening, minimize plumbing use and arrange prompt evaluation because a backup may be developing.",
-    "likely_causes": ["A partial restriction in a shared bathroom branch", "A restriction farther downstream in the building drain or private sewer", "Drainage-system pressure changes involving venting", "A localized bathroom branch condition", "A broader building-drain or main-line problem", "A septic-system drainage problem", "A municipal sewer condition"],
+    "direct_answer": "A toilet flush can push air through the water held in the shower trap, making the drain gurgle. A shared drain restriction or poor venting can disturb that seal. Sound alone can’t identify the cause. If water comes up into the shower or tub, stop using fixtures and call a plumber promptly. Treat dirty water or sewage as an urgent backup.",
+    "likely_causes": ["Local or shared bathroom drain", "Farther downstream", "Venting and air pressure", "Septic or public sewer conditions"],
     "safe_checks": ["Identify which toilet triggers the sound and which shower or tub reacts.", "Note whether the drain only gurgles or whether water visibly bubbles, rises, or becomes dirty.", "Check whether the shower and nearby sinks drain slowly without deliberately adding a large test volume.", "Compare fixtures on other floors and note whether another toilet or low drain reacts.", "Record whether the symptom happens after every flush, after several flushes, or during other household water use.", "Minimize plumbing use if wastewater rises or several fixtures become slow."],
     "professional_help": "Arrange a plumber when the toilet-to-shower interaction repeats, the shower drains slowly, water visibly moves upward, several fixtures react, or symptoms worsen. Stop unnecessary wastewater use and call promptly if dirty water or sewage enters the shower, multiple drains back up, or a lower fixture begins taking wastewater. A septic provider or sewer utility may be appropriate after the private drainage path is assessed.",
     "related_articles": ["shower-water-pulsing", "sink-gurgles-when-toilet-flushes", "multiple-drains-back-up-at-same-time", "toilet-water-rises-when-another-toilet-flushes", "toilet-gurgles-randomly", "toilet-bubbles-when-washer-drains"],
@@ -1018,31 +1016,32 @@
     },
     "body_sections": [
       {
+        "id": "sound-or-water",
+        "heading": "What happens at the shower drain when you flush?",
+        "table": {
+          "headers": ["What you notice", "What to do next"],
+          "rows": [
+            ["Gurgling only", "Air may be moving through the trap. Note any drains that were already slow. Don’t flush again to test."],
+            ["Bubbles or a shift in trap water", "Pressure may be disturbing the water seal. Arrange an inspection if it recurs."],
+            ["Water rises into the shower or tub", "A backup may be developing. Stop using fixtures and call a plumber promptly."],
+            ["Dirty water comes up", "Treat it as wastewater. Stop water use, avoid contact and get urgent plumbing help."],
+            ["Sewage backs up", "Stop water use. Keep people and pets away, avoid wet electrical equipment and call for urgent help."]
+          ]
+        },
+        "paragraphs": ["The trap water may be hidden below the grate. Use what you already noticed without another flush."]
+      },
+      {
         "id": "why-shower-gurgles", "heading": "Why the shower drain makes the sound",
         "paragraphs": ["A shower drain has a curved trap below the opening. Water held in that trap forms a seal between the room and the sanitary drainage system. The trap is not supposed to serve as the system's air vent; plumbing venting is designed to keep pressure changes from disrupting fixture trap seals.", "A toilet flush adds wastewater quickly and displaces air in connected piping. If the shared path is narrowed, or if air cannot move through the drainage and venting system normally, pressure may push or pull at the shower trap water. Air moving through that water can make the familiar gurgle. The sound reveals an interaction, not the exact restriction, vent defect, or concealed pipe layout."]
       },
       {
-        "id": "sound-or-water", "heading": "Is it only a sound, or is water moving?",
-        "table": { "headers": ["What happens at the shower or tub", "How to treat the clue"], "rows": [
-          ["A gurgling sound with no visible water change", "A pressure interaction without an active visible backup; track repetition and other slow fixtures"],
-          ["Small bubbles or slight trap-water movement", "Air is moving through or around the trap water, but the observation does not locate the cause"],
-          ["Water rises visibly in the drain", "Wastewater may be meeting stronger resistance downstream; minimize testing and arrange plumbing evaluation"],
-          ["Dirty or discolored water appears", "A likely drainage backup rather than sound alone; reduce fixture use and avoid contact"],
-          ["Sewage enters the shower or tub", "An urgent sanitation and plumbing problem requiring stopped wastewater use and prompt professional help"]
-        ] },
-        "paragraphs": ["A brief sound is not the same event as wastewater entering the fixture. The amount and cleanliness of visible water, the behavior of other drains, and whether the symptom is worsening determine the response."]
-      },
-      {
-        "id": "common-causes", "heading": "Common reasons a toilet flush makes the shower gurgle",
-        "paragraphs": ["Several drainage conditions can create the same sound, and more than one may be present. Narrow them from the full fixture pattern rather than assuming a cause from one bathroom noise."],
+        "id": "common-causes",
+        "heading": "Where could the shower drain problem start?",
         "causes": [
-          { "heading": "A shared bathroom branch is partly restricted", "text": "The toilet and shower may join a common branch before that pipe reaches a stack or building drain. A partial narrowing reduces the room available for wastewater and displaced air. The toilet's flush can then create a pressure response at the shower trap. Not every bathroom is piped the same way, so proximity is a clue—not a concealed pipe diagram." },
-          { "heading": "A restriction is farther downstream", "text": "A building drain or private sewer that is losing capacity can affect more than the nearby bathroom. Several slow fixtures, other drains gurgling, lower-level drains reacting, repeated backups, or symptoms across floors make a broader downstream restriction more concerning. Locating it requires inspection." },
-          { "heading": "The venting system is not managing air pressure normally", "text": "Plumbing vents admit and release air so trap seals are not exposed to disruptive pressure differences while wastewater moves. A restricted, damaged, undersized, or incorrectly arranged vent can contribute to gurgling. It is not the universal explanation, and a homeowner should not climb onto a roof or attempt to clear a vent stack." },
-          { "heading": "The problem is localized to the bathroom branch", "text": "If one toilet and one nearby shower interact while every other fixture remains normal, a localized branch or vent arrangement may deserve attention first. The exact connection cannot be diagnosed from room location or sound alone." },
-          { "heading": "A larger building-drain or main-line problem is developing", "text": "When toilets and drains in several rooms react, wastewater appears at a low fixture, or repeated use makes symptoms progressively worse, the available downstream path may be substantially restricted. These clues set urgency without replacing a dedicated multi-drain or main-sewer diagnosis." },
-          { "heading": "A septic-system condition is affecting drainage", "text": "For a septic property, tank or outlet trouble, pumping-component problems, an overloaded or saturated drainfield, or another downstream malfunction can coincide with gurgling, slow drains, odors, alarms, wet drainfield areas, or backups. A shower gurgle alone does not prove septic failure." },
-          { "heading": "A public sewer condition is affecting the property", "text": "A municipal sewer obstruction, surcharge, or maintenance event can occasionally make connected fixtures react. Similar neighbor reports, public work, or utility notices add context, but responsibility cannot be assigned before the private and public drainage paths are distinguished." }
+          { "heading": "Local or shared bathroom drain", "text": "A shower that drains slowly on its own may have a restriction near the shower. If it also gurgles when the toilet flushes, report both symptoms. The fixtures may share a partly restricted branch even if the shower usually drains well." },
+          { "heading": "Farther downstream", "text": "When a lower shower takes water during an upstairs flush, or drains in other rooms slow down, the building drain or private sewer may be losing capacity. A plumber can trace the shared path." },
+          { "heading": "Venting and air pressure", "text": "A blocked or poorly arranged vent can expose the shower trap to pressure changes. A gurgle alone can’t distinguish that from a restriction. Leave roof and vent checks to a professional." },
+          { "heading": "Septic or public sewer conditions", "text": "On septic systems, a pump alarm, wet drainfield or trouble at the tank outlet can help explain slow drainage. On public sewers, similar trouble next door or a utility notice may point beyond the property. Report these clues without opening a tank or cleanout." }
         ]
       },
       {
@@ -9649,7 +9648,7 @@
     "system": "electrical",
     "content_type": "diagnostic-guide",
     "published_date": "2026-10-03",
-    "updated_date": "2026-10-04",
+    "updated_date": "2026-12-27",
     "reviewed_date": null,
     "author": "My House Is Doing What?",
     "reading_time": 10,
@@ -9671,7 +9670,7 @@
       "outlet no power GFCI"
     ],
     "target_search_intent": "Help a homeowner safely narrow why one receptacle appears dead while nearby loads still work by checking the plugged-in device, both halves of the duplex receptacle, ordinary wall-switch state, accessible upstream GFCI protection, breaker state, outage scope, and visible warning signs without opening electrical equipment.",
-    "direct_answer": "If one outlet has no power while nearby lights and receptacles still work, first confirm the plugged-in device works elsewhere and check whether both plug-in positions are dead. One half may be wall-switch controlled, an accessible GFCI elsewhere may protect the outlet, or a breaker or circuit condition may be involved. A failed receptacle or open connection is also possible, but the dead outlet does not identify the fault location. Keep every check to normal user controls and visible conditions; stop for heat, burning odor, buzzing, sparking, smoke, discoloration, damage, or moisture.",
+    "direct_answer": "Check for warning signs before touching anything. Stop for heat, smoke, sparks, burning odor, unusual noise, moisture or damage. When everything is cool, dry and intact, a failed device, a wall switch or a tripped GFCI elsewhere can explain why one outlet seems dead. A wiring fault is also possible even if the rest of the room has power.",
     "likely_causes": [
       "A failed lamp, appliance, charger, or other plugged-in device",
       "A wall switch controlling the receptacle or one half of it",
@@ -9710,15 +9709,18 @@
     "body_sections": [
       {
         "id": "device-or-outlet",
-        "heading": "First: make sure the outlet is actually the problem",
+        "heading": "One outlet dead? Start with these safe checks",
         "paragraphs": [
-          "A lamp, charger, power strip, or appliance can fail while the receptacle remains energized. Before treating the wiring as the cause, try a simple known-working device in the suspect outlet, or try the original device at a known-working outlet. Do this only when the device, cord, plug, and receptacle are cool, dry, intact, and free of odor, noise, discoloration, or damage.",
-          "This is a device-versus-outlet check, not an invitation to reproduce a fault. Do not move a hot, sparking, smoking, wet, damaged, or suspicious appliance. Do not repeatedly plug and unplug equipment from a receptacle that appears loose or damaged."
+          "Stop before touching anything if you see smoke, sparks, melting, discoloration, moisture or damage, or notice heat, a burning odor, buzzing or crackling. Leave the equipment alone and call an electrician. For fire, smoke or active arcing, move away and call emergency services.",
+          "Continue only if the outlet, device, plug and cord are cool, dry and intact and there are no warning signs."
         ],
-        "callout": {
-          "title": "Stop before checking if warning signs are present",
-          "text": "Do not touch or operate a receptacle, switch, GFCI, plug, or panel that is hot, wet, discolored, melted, buzzing, crackling, sparking, smoking, or giving off a burning odor. Move away from active fire, smoke, or arcing and call emergency services. Never use water on an electrical fire."
-        }
+        "bullets": [
+          "1. Check the device at a known-working outlet. If it fails there too, set it aside for service.",
+          "2. Try a normal wall switch with a working lamp. It may control just the top or bottom socket.",
+          "3. A GFCI in another room may protect this outlet. Use its RESET button only as directed, with dry hands and a cool, dry, undamaged device. Stop if it won’t reset or trips again.",
+          "4. Note which nearby lights and outlets still work. Several dead devices suggest a wider outage.",
+          "5. Call an electrician if power stays off, comes and goes, or protection trips again. Keep covers in place."
+        ]
       },
       {
         "id": "whole-or-half",
