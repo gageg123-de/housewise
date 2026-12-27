@@ -54,7 +54,7 @@ const sitemapEntries = routes.map((route) => {
   return `  <url><loc>${escapeXml(`${siteUrl}${suffix}`)}</loc>${lastModified ? `<lastmod>${lastModified}</lastmod>` : ""}</url>`;
 });
 await writeFile(path.join(outputDir, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapEntries.join("\n")}\n</urlset>\n`);
-await writeFile(path.join(outputDir, "robots.txt"), `User-agent: *\nAllow: ${basePath}/\nDisallow: ${basePath}/search/\nSitemap: ${siteUrl}/sitemap.xml\n`);
+await writeFile(path.join(outputDir, "robots.txt"), `User-agent: *\nAllow: ${basePath}/\nAllow: ${basePath}/search/$\nDisallow: ${basePath}/search/\nSitemap: ${siteUrl}/sitemap.xml\n`);
 await writeFile(path.join(outputDir, "CNAME"), `${siteConfig.customDomain}\n`);
 
 console.log(`Prepared GitHub Pages export: ${moved + 1} HTML pages plus CNAME, robots.txt, and sitemap.xml.`);

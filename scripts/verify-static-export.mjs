@@ -98,7 +98,10 @@ for (const file of htmlFiles) {
   }
   assert.ok(!html.includes('"@type":"SearchAction"'), `${file} restores obsolete SearchAction schema`);
   assert.equal(html.includes('"@type":"WebSite"'), relativeFile === "index.html", `${file} has incorrect WebSite schema placement`);
-  if (isSearch) assert.ok(/noindex/.test(html), "Search must remain noindex,follow");
+  if (isSearch) {
+    assert.match(html, /<meta name="robots" content="noindex,\s*follow"/);
+    assert.equal(canonical, `${siteUrl}/search/`);
+  }
   for (const match of html.matchAll(/\b(?:href|src|action)=["'](\/[^"']*)/g)) {
     const url = match[1];
     assert.ok(url === basePath || url.startsWith(`${basePath}/`), `${file} contains an unprefixed root URL: ${url}`);
@@ -208,7 +211,26 @@ for (const emptyHub of ["/symptoms/crack/", "/symptoms/cold/", "/symptoms/low-pr
 const robots = await readFile(path.join(outputDir, "robots.txt"), "utf8");
 for (const staleReference of staleProductionReferences) assert.doesNotMatch(robots, staleReference);
 assert.ok(robots.includes(`Sitemap: ${siteUrl}/sitemap.xml`));
-assert.ok(robots.includes(`Disallow: ${basePath}/search/`));
+assert.ok(!sitemapLocations.includes(`${siteUrl}/search/`));
+const rules = [...robots.matchAll(/^(Allow|Disallow): (.+)$/gm)].map(([, action, pattern]) => ({ action, pattern }));
+assert.deepEqual(rules, [
+  { action: "Allow", pattern: `${basePath}/` },
+  { action: "Allow", pattern: `${basePath}/search/$` },
+  { action: "Disallow", pattern: `${basePath}/search/` },
+]);
+// The export uses only prefix rules and exact matches anchored with $.
+function crawlable(pathAndQuery) {
+  const matches = rules.filter(({ pattern }) => pattern.endsWith("$")
+    ? pathAndQuery === pattern.slice(0, -1)
+    : pathAndQuery.startsWith(pattern));
+  matches.sort((a, b) => b.pattern.length - a.pattern.length);
+  return matches[0]?.action === "Allow";
+}
+assert.ok(crawlable(`${basePath}/search/`), "Search must be crawlable to expose noindex");
+for (const suffix of ["?q=toilet", "?page=2", "?q=leak&sort=recent", "results/"]) {
+  assert.ok(!crawlable(`${basePath}/search/${suffix}`), `Unexpected crawl access for search/${suffix}`);
+}
+for (const route of indexableRoutePaths) assert.ok(crawlable(route), `Blocked indexable route: ${route}`);
 
 const cname = await readFile(path.join(outputDir, "CNAME"), "utf8");
 assert.equal(cname.trim(), siteConfig.customDomain);
