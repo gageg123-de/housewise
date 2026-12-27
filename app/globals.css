@@ -89,6 +89,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .breadcrumbs a { text-decoration: underline; text-underline-offset: 3px; }
 .category-body { display: grid; gap: 70px; }
 .category-body h2 { font-size: 36px; }
+.category-body .tag-links a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 14px; }
 .finder-panel { padding: 32px; background: var(--white); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); }
 .finder-step { display: grid; grid-template-columns: 1fr 1.3fr; gap: 30px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); }
 .finder-step label { font: 500 24px Georgia, serif; }

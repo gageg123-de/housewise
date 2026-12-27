@@ -6,14 +6,14 @@
     { "slug": "appliances", "name": "Appliances", "intro": "Practical symptom guides for laundry, kitchen, and household appliances." },
     { "slug": "moisture-and-mold", "name": "Moisture & Mold", "intro": "Condensation, dampness, stains, musty odors, and moisture-source clues." },
     { "slug": "roofing", "name": "Roofing", "intro": "Roof leaks, flashing, drainage, ventilation, and visible roof symptoms." },
-    { "slug": "windows-and-doors", "name": "Windows & Doors", "intro": "Drafts, condensation, sticking, gaps, locks, and water intrusion." },
+    { "slug": "windows-and-doors", "name": "Windows & Doors", "intro": "Look for moisture on the room side of a window, between panes, or around the frame. Compare those clues with rain entering at a front door or dampness on a nearby wall." },
     { "slug": "flooring", "name": "Flooring", "intro": "Squeaks, cracks, movement, stains, and moisture affecting floors." },
     { "slug": "pests", "name": "Pests", "intro": "Signs of insect and animal activity and the conditions that attract them." },
-    { "slug": "attic-and-insulation", "name": "Attic & Insulation", "intro": "Heat, moisture, ventilation, insulation, and attic warning signs." },
-    { "slug": "garage", "name": "Garage", "intro": "Garage-specific moisture, odor, door, slab, and equipment problems." },
-    { "slug": "bathroom", "name": "Bathroom", "intro": "Fixtures, ventilation, moisture, drains, tile, and bathroom surfaces." },
+    { "slug": "attic-and-insulation", "name": "Attic & Insulation", "intro": "Compare moisture on attic ducts, mold in the attic, and ceiling stains. Note whether the ceiling gets wet after rain or the dampness appears while the AC runs." },
+    { "slug": "garage", "name": "Garage", "intro": "Does the garage smell musty, or is water pooling under the water heater? Choose the guide that matches what you noticed." },
+    { "slug": "bathroom", "name": "Bathroom", "intro": "Start with the fixture that reacts. A toilet flush can disturb another bowl, a shower drain, or a sink. For sediment in bath water, pulsing spray, or ceiling mold, choose the guide for that symptom." },
     { "slug": "kitchen", "name": "Kitchen", "intro": "Sink, appliance, ventilation, cabinet, and kitchen plumbing problems." },
     { "slug": "yard-and-drainage", "name": "Yard & Drainage", "intro": "Standing water, grading, downspouts, erosion, and exterior drainage." },
-    { "slug": "sounds-and-smells", "name": "Sounds & Smells", "intro": "Start with the buzz, hum, whistle, mustiness, or other clue you notice." }
+    { "slug": "sounds-and-smells", "name": "Sounds & Smells", "intro": "Find the source of a burning smell, sewer odor, water heater popping, or smoke alarm chirping. For smoke, fire, suspected fuel gas, or a carbon monoxide alarm, leave and call emergency services from safety." }
   ]
 }

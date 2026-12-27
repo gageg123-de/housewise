@@ -1,0 +1,2971 @@
+{
+  "baseline": "d370e181552e4c90b1d5603b590e2543f391a3d3",
+  "date": "2026-12-27",
+  "recent": "2026-11-27 to 2026-12-24",
+  "long": "2026-09-24 to 2026-12-24",
+  "queryColumns": [
+    "query",
+    "impressions",
+    "clicks",
+    "position"
+  ],
+  "overlapColumns": [
+    "page",
+    "other",
+    "shared",
+    "jaccard",
+    "smallerSetCoverage"
+  ],
+  "pages": [
+    {
+      "url": "https://myhouseisdoingwhat.com/",
+      "type": "home",
+      "title": "My House Is Doing What? | Answers for the weird things your home does.",
+      "description": "Answers for the weird things your home does. Calm, practical guides to leaks, smells, noises, moisture, electrical behavior, and other home problems.",
+      "canonical": "https://myhouseisdoingwhat.com",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 69,
+      "guideLinks": 6,
+      "uniqueGuideLinks": 6,
+      "editorialWords": 345,
+      "internalSources": 103,
+      "inbound": "Shared shell on all 103 checked paths",
+      "usefulDestinations": [
+        "/",
+        "/find-a-problem/",
+        "/hvac/",
+        "/plumbing/",
+        "/electrical/",
+        "/appliances/",
+        "/search/",
+        "/moisture-and-mold/mold-in-attic/",
+        "/moisture-and-mold/ceiling-wet-after-rain/",
+        "/hvac/ac-ductwork-sweating-in-attic/",
+        "/attic-and-insulation/",
+        "/moisture-and-mold/",
+        "/windows-and-doors/",
+        "/garage/",
+        "/bathroom/"
+      ],
+      "purposeAndAssessment": "Entry point for the room explorer, search, Finder, categories and popular guides.",
+      "closestHub": null,
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 16,
+          "position": 4.1
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 28,
+          "position": 3.2
+        }
+      },
+      "gscQueries": [
+        [
+          "why does my home",
+          1,
+          0,
+          5
+        ],
+        [
+          "why does my house",
+          1,
+          0,
+          1
+        ]
+      ],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/about/",
+      "type": "information",
+      "title": "About My House Is Doing What?",
+      "description": "Learn who maintains our homeowner guides, how we research symptoms and how to report a correction.",
+      "canonical": "https://myhouseisdoingwhat.com/about/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 0,
+      "guideLinks": 0,
+      "uniqueGuideLinks": 0,
+      "editorialWords": 343,
+      "internalSources": 103,
+      "inbound": "Shared shell on all 103 checked paths",
+      "usefulDestinations": [
+        "/",
+        "/find-a-problem/",
+        "/hvac/",
+        "/plumbing/",
+        "/electrical/",
+        "/appliances/",
+        "/search/",
+        "/sitemap.xml",
+        "/moisture-and-mold/"
+      ],
+      "purposeAndAssessment": "Explain independent operation, editorial responsibility and the purpose of the library.",
+      "closestHub": null,
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 15,
+          "position": 11.3
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 46,
+          "position": 8.5
+        }
+      },
+      "gscQueries": [
+        [
+          "my house is",
+          1,
+          0,
+          30
+        ],
+        [
+          "why is it in my house",
+          2,
+          0,
+          19.5
+        ],
+        [
+          "why my house",
+          2,
+          0,
+          20.5
+        ]
+      ],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/appliances/",
+      "type": "primary category",
+      "title": "Appliances Problem Guides | My House Is Doing What?",
+      "description": "Practical symptom guides for laundry, kitchen, and household appliances.",
+      "canonical": "https://myhouseisdoingwhat.com/appliances/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 8,
+      "guideLinks": 8,
+      "uniqueGuideLinks": 8,
+      "editorialWords": 26,
+      "internalSources": 103,
+      "inbound": [
+        "/",
+        "/about/",
+        "/appliances/",
+        "/appliances/dishwasher-not-cleaning-dishes/",
+        "/appliances/dishwasher-not-draining/",
+        "/appliances/dishwasher-not-drying-dishes/",
+        "/appliances/dryer-keeps-shutting-off/",
+        "/appliances/dryer-smells-like-burning/",
+        "/appliances/dryer-taking-two-cycles/",
+        "/appliances/freezer-frost-buildup/",
+        "/appliances/refrigerator-running-constantly/",
+        "/attic-and-insulation/",
+        "/bathroom/",
+        "/contact/",
+        "/editorial-policy/",
+        "/electrical/",
+        "/electrical/ceiling-fan-wobbles/",
+        "/electrical/circuit-breaker-keeps-tripping/",
+        "/electrical/circuit-breaker-wont-reset/",
+        "/electrical/electrical-panel-buzzing/",
+        "/electrical/gfci-outlet-keeps-tripping/",
+        "/electrical/gfci-outlet-wont-reset/",
+        "/electrical/half-house-has-no-power/",
+        "/electrical/lights-flicker-randomly/",
+        "/electrical/lights-flicker-when-appliance-turns-on/",
+        "/electrical/no-power-in-one-room/",
+        "/electrical/one-outlet-has-no-power/",
+        "/electrical/outlet-buzzing/",
+        "/electrical/outlet-warm/",
+        "/electrical/smoke-alarm-chirping-after-battery-change/",
+        "/electrical/whole-house-without-power/",
+        "/find-a-problem/",
+        "/garage/",
+        "/hvac/",
+        "/hvac/ac-ductwork-sweating-in-attic/",
+        "/hvac/ac-filter-wet/",
+        "/hvac/ac-keeps-turning-on-and-off/",
+        "/hvac/ac-running-but-not-cooling/",
+        "/hvac/ac-vent-sweating/",
+        "/hvac/air-handler-sweating/",
+        "/hvac/can-replacing-registers-improve-airflow/",
+        "/hvac/furnace-blowing-cold-air/",
+        "/hvac/furnace-smells-like-burning/",
+        "/hvac/house-humid-with-ac-running/",
+        "/hvac/water-around-indoor-ac-unit/",
+        "/hvac/water-dripping-from-ac-vent/",
+        "/hvac/weak-airflow-from-one-vent/",
+        "/moisture-and-mold/",
+        "/moisture-and-mold/bedroom-smells-musty/",
+        "/moisture-and-mold/ceiling-wet-after-rain/",
+        "/moisture-and-mold/condensation-between-window-panes/",
+        "/moisture-and-mold/condensation-inside-windows/",
+        "/moisture-and-mold/front-door-leaking-when-it-rains/",
+        "/moisture-and-mold/garage-smells-musty/",
+        "/moisture-and-mold/mold-growing-around-windows/",
+        "/moisture-and-mold/mold-growing-on-ceiling/",
+        "/moisture-and-mold/mold-in-attic/",
+        "/moisture-and-mold/wall-wet-after-rain/",
+        "/moisture-and-mold/walls-sweating/",
+        "/moisture-and-mold/water-dripping-from-bathroom-exhaust-fan/",
+        "/moisture-and-mold/water-stain-on-ceiling/",
+        "/moisture-and-mold/wet-spot-on-wall/",
+        "/moisture-and-mold/window-leaking-when-it-rains/",
+        "/plumbing/",
+        "/plumbing/garbage-disposal-hums-but-wont-spin/",
+        "/plumbing/house-smells-like-sewer-gas/",
+        "/plumbing/low-water-pressure-one-faucet/",
+        "/plumbing/multiple-drains-back-up-at-same-time/",
+        "/plumbing/sediment-in-bath-water/",
+        "/plumbing/sediment-in-water/",
+        "/plumbing/shower-drain-gurgles-when-toilet-flushes/",
+        "/plumbing/shower-water-pulsing/",
+        "/plumbing/sink-gurgles-when-toilet-flushes/",
+        "/plumbing/sink-leaking-from-drain/",
+        "/plumbing/toilet-bubbles-when-washer-drains/",
+        "/plumbing/toilet-gurgles-randomly/",
+        "/plumbing/toilet-keeps-running-after-flushing/",
+        "/plumbing/toilet-water-rises-when-another-toilet-flushes/",
+        "/plumbing/toilet-whistles-after-flushing/",
+        "/plumbing/water-bill-suddenly-high/",
+        "/plumbing/water-heater-popping-rumbling-noise/",
+        "/plumbing/water-under-water-heater/",
+        "/privacy/",
+        "/sounds-and-smells/",
+        "/symptoms/airflow/",
+        "/symptoms/appliance-behavior/",
+        "/symptoms/clogging/",
+        "/symptoms/discoloration/",
+        "/symptoms/drainage/",
+        "/symptoms/electrical-behavior/",
+        "/symptoms/heat/",
+        "/symptoms/leaking/",
+        "/symptoms/moisture/",
+        "/symptoms/noise/",
+        "/symptoms/plumbing-behavior/",
+        "/symptoms/smell/",
+        "/symptoms/vibration/",
+        "/symptoms/water-pressure/",
+        "/terms/",
+        "/windows-and-doors/",
+        "/search/",
+        "/404.html",
+        "/audit-nonexistent-page/"
+      ],
+      "usefulDestinations": [
+        "/appliances/dryer-taking-two-cycles/",
+        "/appliances/dryer-smells-like-burning/",
+        "/appliances/dishwasher-not-drying-dishes/",
+        "/appliances/dishwasher-not-cleaning-dishes/",
+        "/appliances/dishwasher-not-draining/",
+        "/appliances/dryer-keeps-shutting-off/",
+        "/appliances/refrigerator-running-constantly/",
+        "/appliances/freezer-frost-buildup/"
+      ],
+      "purposeAndAssessment": "Compare laundry, dishwasher and refrigeration faults. Appliance behavior also includes HVAC and plumbing equipment.",
+      "closestHub": {
+        "path": "/symptoms/appliance-behavior/",
+        "shared": 8,
+        "jaccard": 0.571
+      },
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 2,
+          "position": 5
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 8,
+          "position": 5.8
+        }
+      },
+      "gscQueries": [],
+      "disposition": "IMPROVE",
+      "change": "Identify site-wide symptom links, label the local guide list and provide 44px symptom targets.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/attic-and-insulation/",
+      "type": "secondary category",
+      "title": "Attic & Insulation Problem Guides | My House Is Doing What?",
+      "description": "Heat, moisture, ventilation, insulation, and attic warning signs.",
+      "canonical": "https://myhouseisdoingwhat.com/attic-and-insulation/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 6,
+      "guideLinks": 6,
+      "uniqueGuideLinks": 6,
+      "editorialWords": 25,
+      "internalSources": 1,
+      "inbound": [
+        "/"
+      ],
+      "usefulDestinations": [
+        "/hvac/ac-ductwork-sweating-in-attic/",
+        "/hvac/air-handler-sweating/",
+        "/moisture-and-mold/mold-growing-on-ceiling/",
+        "/moisture-and-mold/water-stain-on-ceiling/",
+        "/moisture-and-mold/mold-in-attic/",
+        "/moisture-and-mold/ceiling-wet-after-rain/"
+      ],
+      "purposeAndAssessment": "Trace attic and ceiling moisture. Six guides cover moisture, with no insulation-installation or general heat guide. The attic warning signs query supports retaining this entry point.",
+      "closestHub": {
+        "path": "/symptoms/discoloration/",
+        "shared": 6,
+        "jaccard": 0.333
+      },
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 16,
+          "position": 85.1
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 17,
+          "position": 86
+        }
+      },
+      "gscQueries": [
+        [
+          "attic warning signs",
+          14,
+          0,
+          93.2
+        ]
+      ],
+      "disposition": "IMPROVE",
+      "change": "Identify site-wide symptom links, label the local guide list and provide 44px symptom targets. Correct scope in introduction and metadata.",
+      "revisedDescription": "Compare moisture on attic ducts, mold in the attic, and ceiling stains. Note whether the ceiling gets wet after rain or the dampness appears while the AC runs.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/bathroom/",
+      "type": "secondary category",
+      "title": "Bathroom Problem Guides | My House Is Doing What?",
+      "description": "Fixtures, ventilation, moisture, drains, tile, and bathroom surfaces.",
+      "canonical": "https://myhouseisdoingwhat.com/bathroom/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 11,
+      "guideLinks": 11,
+      "uniqueGuideLinks": 11,
+      "editorialWords": 25,
+      "internalSources": 1,
+      "inbound": [
+        "/"
+      ],
+      "usefulDestinations": [
+        "/plumbing/toilet-gurgles-randomly/",
+        "/plumbing/toilet-water-rises-when-another-toilet-flushes/",
+        "/plumbing/shower-drain-gurgles-when-toilet-flushes/",
+        "/plumbing/multiple-drains-back-up-at-same-time/",
+        "/plumbing/toilet-bubbles-when-washer-drains/",
+        "/plumbing/toilet-whistles-after-flushing/",
+        "/plumbing/sediment-in-bath-water/",
+        "/moisture-and-mold/mold-growing-on-ceiling/",
+        "/plumbing/sink-gurgles-when-toilet-flushes/",
+        "/plumbing/shower-water-pulsing/",
+        "/plumbing/toilet-keeps-running-after-flushing/"
+      ],
+      "purposeAndAssessment": "Compare flush reactions, bath water, shower flow and ceiling mold. Ten plumbing matches plus a ceiling guide provide a room-first route. No tile or ventilation guide in this collection.",
+      "closestHub": {
+        "path": "/symptoms/clogging/",
+        "shared": 6,
+        "jaccard": 0.545
+      },
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 1,
+          "position": 8
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 9,
+          "position": 4.7
+        }
+      },
+      "gscQueries": [],
+      "disposition": "IMPROVE",
+      "change": "Identify site-wide symptom links, label the local guide list and provide 44px symptom targets. Correct scope in introduction and metadata.",
+      "revisedDescription": "Start with the fixture that reacts. A toilet flush can disturb another bowl, a shower drain, or a sink. For sediment in bath water, pulsing spray, or ceiling mold, choose the guide for that symptom.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/contact/",
+      "type": "information",
+      "title": "Contact My House Is Doing What?",
+      "description": "Have a question about a guide, a correction to suggest or feedback about the site? Email us using the address below.",
+      "canonical": "https://myhouseisdoingwhat.com/contact/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 0,
+      "guideLinks": 0,
+      "uniqueGuideLinks": 0,
+      "editorialWords": 163,
+      "internalSources": 103,
+      "inbound": "Shared shell on all 103 checked paths",
+      "usefulDestinations": [
+        "/",
+        "/find-a-problem/",
+        "/hvac/",
+        "/plumbing/",
+        "/electrical/",
+        "/appliances/",
+        "/search/",
+        "/sitemap.xml",
+        "/moisture-and-mold/"
+      ],
+      "purposeAndAssessment": "Provide the public email, correction process and safety boundaries.",
+      "closestHub": null,
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 2,
+          "position": 3.5
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 7,
+          "position": 5.4
+        }
+      },
+      "gscQueries": [],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/editorial-policy/",
+      "type": "information",
+      "title": "Editorial Policy | My House Is Doing What?",
+      "description": "How My House Is Doing What? researches, writes, updates, and connects homeowner problem guides.",
+      "canonical": "https://myhouseisdoingwhat.com/editorial-policy/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 0,
+      "guideLinks": 0,
+      "uniqueGuideLinks": 0,
+      "editorialWords": 176,
+      "internalSources": 103,
+      "inbound": "Shared shell on all 103 checked paths",
+      "usefulDestinations": [
+        "/",
+        "/find-a-problem/",
+        "/hvac/",
+        "/plumbing/",
+        "/electrical/",
+        "/appliances/",
+        "/search/",
+        "/sitemap.xml",
+        "/moisture-and-mold/"
+      ],
+      "purposeAndAssessment": "Explain evidence standards, review status and corrections.",
+      "closestHub": null,
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 1,
+          "position": 3
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 3,
+          "position": 3.3
+        }
+      },
+      "gscQueries": [],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/electrical/",
+      "type": "primary category",
+      "title": "Electrical Problem Guides | My House Is Doing What?",
+      "description": "Outlets, lights, switches, circuits, fans, and unusual electrical behavior.",
+      "canonical": "https://myhouseisdoingwhat.com/electrical/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 15,
+      "guideLinks": 15,
+      "uniqueGuideLinks": 15,
+      "editorialWords": 26,
+      "internalSources": 103,
+      "inbound": [
+        "/",
+        "/about/",
+        "/appliances/",
+        "/appliances/dishwasher-not-cleaning-dishes/",
+        "/appliances/dishwasher-not-draining/",
+        "/appliances/dishwasher-not-drying-dishes/",
+        "/appliances/dryer-keeps-shutting-off/",
+        "/appliances/dryer-smells-like-burning/",
+        "/appliances/dryer-taking-two-cycles/",
+        "/appliances/freezer-frost-buildup/",
+        "/appliances/refrigerator-running-constantly/",
+        "/attic-and-insulation/",
+        "/bathroom/",
+        "/contact/",
+        "/editorial-policy/",
+        "/electrical/",
+        "/electrical/ceiling-fan-wobbles/",
+        "/electrical/circuit-breaker-keeps-tripping/",
+        "/electrical/circuit-breaker-wont-reset/",
+        "/electrical/electrical-panel-buzzing/",
+        "/electrical/gfci-outlet-keeps-tripping/",
+        "/electrical/gfci-outlet-wont-reset/",
+        "/electrical/half-house-has-no-power/",
+        "/electrical/lights-flicker-randomly/",
+        "/electrical/lights-flicker-when-appliance-turns-on/",
+        "/electrical/no-power-in-one-room/",
+        "/electrical/one-outlet-has-no-power/",
+        "/electrical/outlet-buzzing/",
+        "/electrical/outlet-warm/",
+        "/electrical/smoke-alarm-chirping-after-battery-change/",
+        "/electrical/whole-house-without-power/",
+        "/find-a-problem/",
+        "/garage/",
+        "/hvac/",
+        "/hvac/ac-ductwork-sweating-in-attic/",
+        "/hvac/ac-filter-wet/",
+        "/hvac/ac-keeps-turning-on-and-off/",
+        "/hvac/ac-running-but-not-cooling/",
+        "/hvac/ac-vent-sweating/",
+        "/hvac/air-handler-sweating/",
+        "/hvac/can-replacing-registers-improve-airflow/",
+        "/hvac/furnace-blowing-cold-air/",
+        "/hvac/furnace-smells-like-burning/",
+        "/hvac/house-humid-with-ac-running/",
+        "/hvac/water-around-indoor-ac-unit/",
+        "/hvac/water-dripping-from-ac-vent/",
+        "/hvac/weak-airflow-from-one-vent/",
+        "/moisture-and-mold/",
+        "/moisture-and-mold/bedroom-smells-musty/",
+        "/moisture-and-mold/ceiling-wet-after-rain/",
+        "/moisture-and-mold/condensation-between-window-panes/",
+        "/moisture-and-mold/condensation-inside-windows/",
+        "/moisture-and-mold/front-door-leaking-when-it-rains/",
+        "/moisture-and-mold/garage-smells-musty/",
+        "/moisture-and-mold/mold-growing-around-windows/",
+        "/moisture-and-mold/mold-growing-on-ceiling/",
+        "/moisture-and-mold/mold-in-attic/",
+        "/moisture-and-mold/wall-wet-after-rain/",
+        "/moisture-and-mold/walls-sweating/",
+        "/moisture-and-mold/water-dripping-from-bathroom-exhaust-fan/",
+        "/moisture-and-mold/water-stain-on-ceiling/",
+        "/moisture-and-mold/wet-spot-on-wall/",
+        "/moisture-and-mold/window-leaking-when-it-rains/",
+        "/plumbing/",
+        "/plumbing/garbage-disposal-hums-but-wont-spin/",
+        "/plumbing/house-smells-like-sewer-gas/",
+        "/plumbing/low-water-pressure-one-faucet/",
+        "/plumbing/multiple-drains-back-up-at-same-time/",
+        "/plumbing/sediment-in-bath-water/",
+        "/plumbing/sediment-in-water/",
+        "/plumbing/shower-drain-gurgles-when-toilet-flushes/",
+        "/plumbing/shower-water-pulsing/",
+        "/plumbing/sink-gurgles-when-toilet-flushes/",
+        "/plumbing/sink-leaking-from-drain/",
+        "/plumbing/toilet-bubbles-when-washer-drains/",
+        "/plumbing/toilet-gurgles-randomly/",
+        "/plumbing/toilet-keeps-running-after-flushing/",
+        "/plumbing/toilet-water-rises-when-another-toilet-flushes/",
+        "/plumbing/toilet-whistles-after-flushing/",
+        "/plumbing/water-bill-suddenly-high/",
+        "/plumbing/water-heater-popping-rumbling-noise/",
+        "/plumbing/water-under-water-heater/",
+        "/privacy/",
+        "/sounds-and-smells/",
+        "/symptoms/airflow/",
+        "/symptoms/appliance-behavior/",
+        "/symptoms/clogging/",
+        "/symptoms/discoloration/",
+        "/symptoms/drainage/",
+        "/symptoms/electrical-behavior/",
+        "/symptoms/heat/",
+        "/symptoms/leaking/",
+        "/symptoms/moisture/",
+        "/symptoms/noise/",
+        "/symptoms/plumbing-behavior/",
+        "/symptoms/smell/",
+        "/symptoms/vibration/",
+        "/symptoms/water-pressure/",
+        "/terms/",
+        "/windows-and-doors/",
+        "/search/",
+        "/404.html",
+        "/audit-nonexistent-page/"
+      ],
+      "usefulDestinations": [
+        "/electrical/outlet-warm/",
+        "/electrical/lights-flicker-when-appliance-turns-on/",
+        "/electrical/outlet-buzzing/",
+        "/electrical/ceiling-fan-wobbles/",
+        "/electrical/lights-flicker-randomly/",
+        "/electrical/circuit-breaker-keeps-tripping/",
+        "/electrical/circuit-breaker-wont-reset/",
+        "/electrical/no-power-in-one-room/",
+        "/electrical/one-outlet-has-no-power/",
+        "/electrical/gfci-outlet-wont-reset/",
+        "/electrical/gfci-outlet-keeps-tripping/",
+        "/electrical/electrical-panel-buzzing/",
+        "/electrical/half-house-has-no-power/",
+        "/electrical/whole-house-without-power/",
+        "/electrical/smoke-alarm-chirping-after-battery-change/"
+      ],
+      "purposeAndAssessment": "Navigate by outlet, light, circuit or fan. The electrical behavior archive adds appliance and furnace symptoms.",
+      "closestHub": {
+        "path": "/symptoms/electrical-behavior/",
+        "shared": 15,
+        "jaccard": 0.833
+      },
+      "signals": {
+        "recent": {
+          "clicks": 1,
+          "impressions": 5,
+          "position": 21
+        },
+        "long": {
+          "clicks": 1,
+          "impressions": 13,
+          "position": 10.2
+        }
+      },
+      "gscQueries": [],
+      "disposition": "IMPROVE",
+      "change": "Identify site-wide symptom links, label the local guide list and provide 44px symptom targets.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/find-a-problem/",
+      "type": "find-a-problem",
+      "title": "Home Problem Finder | My House Is Doing What?",
+      "description": "Choose a location and symptom to find relevant homeowner guides.",
+      "canonical": "https://myhouseisdoingwhat.com/find-a-problem/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 69,
+      "guideLinks": 0,
+      "uniqueGuideLinks": 0,
+      "editorialWords": 133,
+      "internalSources": 103,
+      "inbound": "Shared shell on all 103 checked paths",
+      "usefulDestinations": [
+        "/",
+        "/find-a-problem/",
+        "/hvac/",
+        "/plumbing/",
+        "/electrical/",
+        "/appliances/",
+        "/search/",
+        "/sitemap.xml",
+        "/moisture-and-mold/"
+      ],
+      "purposeAndAssessment": "Select a location and symptom to get ranked guides. The initial HTML has no guide links until the visitor chooses a location and symptom.",
+      "closestHub": null,
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 18,
+          "position": 5.4
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 18,
+          "position": 5.4
+        }
+      },
+      "gscQueries": [],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/garage/",
+      "type": "secondary category",
+      "title": "Garage Problem Guides | My House Is Doing What?",
+      "description": "Garage-specific moisture, odor, door, slab, and equipment problems.",
+      "canonical": "https://myhouseisdoingwhat.com/garage/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 2,
+      "guideLinks": 2,
+      "uniqueGuideLinks": 2,
+      "editorialWords": 25,
+      "internalSources": 1,
+      "inbound": [
+        "/"
+      ],
+      "usefulDestinations": [
+        "/moisture-and-mold/garage-smells-musty/",
+        "/plumbing/water-under-water-heater/"
+      ],
+      "purposeAndAssessment": "Choose between musty air and a water heater puddle. The previous introduction mentioned doors and slabs absent from the two cards.",
+      "closestHub": {
+        "path": "/symptoms/smell/",
+        "shared": 1,
+        "jaccard": 0.167
+      },
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 2,
+          "position": 6
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 8,
+          "position": 7.5
+        }
+      },
+      "gscQueries": [],
+      "disposition": "IMPROVE",
+      "change": "Identify site-wide symptom links, label the local guide list and provide 44px symptom targets. Correct scope in introduction and metadata.",
+      "revisedDescription": "Does the garage smell musty, or is water pooling under the water heater? Choose the guide that matches what you noticed.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/hvac/",
+      "type": "primary category",
+      "title": "HVAC Problem Guides | My House Is Doing What?",
+      "description": "Heating, cooling, airflow, thermostat, and indoor-comfort problems.",
+      "canonical": "https://myhouseisdoingwhat.com/hvac/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 15,
+      "guideLinks": 15,
+      "uniqueGuideLinks": 15,
+      "editorialWords": 24,
+      "internalSources": 103,
+      "inbound": [
+        "/",
+        "/about/",
+        "/appliances/",
+        "/appliances/dishwasher-not-cleaning-dishes/",
+        "/appliances/dishwasher-not-draining/",
+        "/appliances/dishwasher-not-drying-dishes/",
+        "/appliances/dryer-keeps-shutting-off/",
+        "/appliances/dryer-smells-like-burning/",
+        "/appliances/dryer-taking-two-cycles/",
+        "/appliances/freezer-frost-buildup/",
+        "/appliances/refrigerator-running-constantly/",
+        "/attic-and-insulation/",
+        "/bathroom/",
+        "/contact/",
+        "/editorial-policy/",
+        "/electrical/",
+        "/electrical/ceiling-fan-wobbles/",
+        "/electrical/circuit-breaker-keeps-tripping/",
+        "/electrical/circuit-breaker-wont-reset/",
+        "/electrical/electrical-panel-buzzing/",
+        "/electrical/gfci-outlet-keeps-tripping/",
+        "/electrical/gfci-outlet-wont-reset/",
+        "/electrical/half-house-has-no-power/",
+        "/electrical/lights-flicker-randomly/",
+        "/electrical/lights-flicker-when-appliance-turns-on/",
+        "/electrical/no-power-in-one-room/",
+        "/electrical/one-outlet-has-no-power/",
+        "/electrical/outlet-buzzing/",
+        "/electrical/outlet-warm/",
+        "/electrical/smoke-alarm-chirping-after-battery-change/",
+        "/electrical/whole-house-without-power/",
+        "/find-a-problem/",
+        "/garage/",
+        "/hvac/",
+        "/hvac/ac-ductwork-sweating-in-attic/",
+        "/hvac/ac-filter-wet/",
+        "/hvac/ac-keeps-turning-on-and-off/",
+        "/hvac/ac-running-but-not-cooling/",
+        "/hvac/ac-vent-sweating/",
+        "/hvac/air-handler-sweating/",
+        "/hvac/can-replacing-registers-improve-airflow/",
+        "/hvac/furnace-blowing-cold-air/",
+        "/hvac/furnace-smells-like-burning/",
+        "/hvac/house-humid-with-ac-running/",
+        "/hvac/water-around-indoor-ac-unit/",
+        "/hvac/water-dripping-from-ac-vent/",
+        "/hvac/weak-airflow-from-one-vent/",
+        "/moisture-and-mold/",
+        "/moisture-and-mold/bedroom-smells-musty/",
+        "/moisture-and-mold/ceiling-wet-after-rain/",
+        "/moisture-and-mold/condensation-between-window-panes/",
+        "/moisture-and-mold/condensation-inside-windows/",
+        "/moisture-and-mold/front-door-leaking-when-it-rains/",
+        "/moisture-and-mold/garage-smells-musty/",
+        "/moisture-and-mold/mold-growing-around-windows/",
+        "/moisture-and-mold/mold-growing-on-ceiling/",
+        "/moisture-and-mold/mold-in-attic/",
+        "/moisture-and-mold/wall-wet-after-rain/",
+        "/moisture-and-mold/walls-sweating/",
+        "/moisture-and-mold/water-dripping-from-bathroom-exhaust-fan/",
+        "/moisture-and-mold/water-stain-on-ceiling/",
+        "/moisture-and-mold/wet-spot-on-wall/",
+        "/moisture-and-mold/window-leaking-when-it-rains/",
+        "/plumbing/",
+        "/plumbing/garbage-disposal-hums-but-wont-spin/",
+        "/plumbing/house-smells-like-sewer-gas/",
+        "/plumbing/low-water-pressure-one-faucet/",
+        "/plumbing/multiple-drains-back-up-at-same-time/",
+        "/plumbing/sediment-in-bath-water/",
+        "/plumbing/sediment-in-water/",
+        "/plumbing/shower-drain-gurgles-when-toilet-flushes/",
+        "/plumbing/shower-water-pulsing/",
+        "/plumbing/sink-gurgles-when-toilet-flushes/",
+        "/plumbing/sink-leaking-from-drain/",
+        "/plumbing/toilet-bubbles-when-washer-drains/",
+        "/plumbing/toilet-gurgles-randomly/",
+        "/plumbing/toilet-keeps-running-after-flushing/",
+        "/plumbing/toilet-water-rises-when-another-toilet-flushes/",
+        "/plumbing/toilet-whistles-after-flushing/",
+        "/plumbing/water-bill-suddenly-high/",
+        "/plumbing/water-heater-popping-rumbling-noise/",
+        "/plumbing/water-under-water-heater/",
+        "/privacy/",
+        "/sounds-and-smells/",
+        "/symptoms/airflow/",
+        "/symptoms/appliance-behavior/",
+        "/symptoms/clogging/",
+        "/symptoms/discoloration/",
+        "/symptoms/drainage/",
+        "/symptoms/electrical-behavior/",
+        "/symptoms/heat/",
+        "/symptoms/leaking/",
+        "/symptoms/moisture/",
+        "/symptoms/noise/",
+        "/symptoms/plumbing-behavior/",
+        "/symptoms/smell/",
+        "/symptoms/vibration/",
+        "/symptoms/water-pressure/",
+        "/terms/",
+        "/windows-and-doors/",
+        "/search/",
+        "/404.html",
+        "/audit-nonexistent-page/"
+      ],
+      "usefulDestinations": [
+        "/hvac/ac-vent-sweating/",
+        "/hvac/water-dripping-from-ac-vent/",
+        "/hvac/house-humid-with-ac-running/",
+        "/hvac/ac-ductwork-sweating-in-attic/",
+        "/hvac/water-around-indoor-ac-unit/",
+        "/hvac/ac-filter-wet/",
+        "/hvac/air-handler-sweating/",
+        "/moisture-and-mold/mold-in-attic/",
+        "/moisture-and-mold/wet-spot-on-wall/",
+        "/hvac/can-replacing-registers-improve-airflow/",
+        "/hvac/weak-airflow-from-one-vent/",
+        "/hvac/ac-keeps-turning-on-and-off/",
+        "/hvac/ac-running-but-not-cooling/",
+        "/hvac/furnace-smells-like-burning/",
+        "/hvac/furnace-blowing-cold-air/"
+      ],
+      "purposeAndAssessment": "Compare heating, cooling, airflow and equipment moisture. The five airflow matches form a smaller equipment-specific subset.",
+      "closestHub": {
+        "path": "/symptoms/airflow/",
+        "shared": 5,
+        "jaccard": 0.333
+      },
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 2,
+          "position": 5.5
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 10,
+          "position": 4.4
+        }
+      },
+      "gscQueries": [],
+      "disposition": "IMPROVE",
+      "change": "Identify site-wide symptom links, label the local guide list and provide 44px symptom targets.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/moisture-and-mold/",
+      "type": "primary category",
+      "title": "Moisture & Mold Problem Guides | My House Is Doing What?",
+      "description": "Condensation, dampness, stains, musty odors, and moisture-source clues.",
+      "canonical": "https://myhouseisdoingwhat.com/moisture-and-mold/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 22,
+      "guideLinks": 22,
+      "uniqueGuideLinks": 22,
+      "editorialWords": 25,
+      "internalSources": 103,
+      "inbound": [
+        "/",
+        "/about/",
+        "/appliances/",
+        "/appliances/dishwasher-not-cleaning-dishes/",
+        "/appliances/dishwasher-not-draining/",
+        "/appliances/dishwasher-not-drying-dishes/",
+        "/appliances/dryer-keeps-shutting-off/",
+        "/appliances/dryer-smells-like-burning/",
+        "/appliances/dryer-taking-two-cycles/",
+        "/appliances/freezer-frost-buildup/",
+        "/appliances/refrigerator-running-constantly/",
+        "/attic-and-insulation/",
+        "/bathroom/",
+        "/contact/",
+        "/editorial-policy/",
+        "/electrical/",
+        "/electrical/ceiling-fan-wobbles/",
+        "/electrical/circuit-breaker-keeps-tripping/",
+        "/electrical/circuit-breaker-wont-reset/",
+        "/electrical/electrical-panel-buzzing/",
+        "/electrical/gfci-outlet-keeps-tripping/",
+        "/electrical/gfci-outlet-wont-reset/",
+        "/electrical/half-house-has-no-power/",
+        "/electrical/lights-flicker-randomly/",
+        "/electrical/lights-flicker-when-appliance-turns-on/",
+        "/electrical/no-power-in-one-room/",
+        "/electrical/one-outlet-has-no-power/",
+        "/electrical/outlet-buzzing/",
+        "/electrical/outlet-warm/",
+        "/electrical/smoke-alarm-chirping-after-battery-change/",
+        "/electrical/whole-house-without-power/",
+        "/find-a-problem/",
+        "/garage/",
+        "/hvac/",
+        "/hvac/ac-ductwork-sweating-in-attic/",
+        "/hvac/ac-filter-wet/",
+        "/hvac/ac-keeps-turning-on-and-off/",
+        "/hvac/ac-running-but-not-cooling/",
+        "/hvac/ac-vent-sweating/",
+        "/hvac/air-handler-sweating/",
+        "/hvac/can-replacing-registers-improve-airflow/",
+        "/hvac/furnace-blowing-cold-air/",
+        "/hvac/furnace-smells-like-burning/",
+        "/hvac/house-humid-with-ac-running/",
+        "/hvac/water-around-indoor-ac-unit/",
+        "/hvac/water-dripping-from-ac-vent/",
+        "/hvac/weak-airflow-from-one-vent/",
+        "/moisture-and-mold/",
+        "/moisture-and-mold/bedroom-smells-musty/",
+        "/moisture-and-mold/ceiling-wet-after-rain/",
+        "/moisture-and-mold/condensation-between-window-panes/",
+        "/moisture-and-mold/condensation-inside-windows/",
+        "/moisture-and-mold/front-door-leaking-when-it-rains/",
+        "/moisture-and-mold/garage-smells-musty/",
+        "/moisture-and-mold/mold-growing-around-windows/",
+        "/moisture-and-mold/mold-growing-on-ceiling/",
+        "/moisture-and-mold/mold-in-attic/",
+        "/moisture-and-mold/wall-wet-after-rain/",
+        "/moisture-and-mold/walls-sweating/",
+        "/moisture-and-mold/water-dripping-from-bathroom-exhaust-fan/",
+        "/moisture-and-mold/water-stain-on-ceiling/",
+        "/moisture-and-mold/wet-spot-on-wall/",
+        "/moisture-and-mold/window-leaking-when-it-rains/",
+        "/plumbing/",
+        "/plumbing/garbage-disposal-hums-but-wont-spin/",
+        "/plumbing/house-smells-like-sewer-gas/",
+        "/plumbing/low-water-pressure-one-faucet/",
+        "/plumbing/multiple-drains-back-up-at-same-time/",
+        "/plumbing/sediment-in-bath-water/",
+        "/plumbing/sediment-in-water/",
+        "/plumbing/shower-drain-gurgles-when-toilet-flushes/",
+        "/plumbing/shower-water-pulsing/",
+        "/plumbing/sink-gurgles-when-toilet-flushes/",
+        "/plumbing/sink-leaking-from-drain/",
+        "/plumbing/toilet-bubbles-when-washer-drains/",
+        "/plumbing/toilet-gurgles-randomly/",
+        "/plumbing/toilet-keeps-running-after-flushing/",
+        "/plumbing/toilet-water-rises-when-another-toilet-flushes/",
+        "/plumbing/toilet-whistles-after-flushing/",
+        "/plumbing/water-bill-suddenly-high/",
+        "/plumbing/water-heater-popping-rumbling-noise/",
+        "/plumbing/water-under-water-heater/",
+        "/privacy/",
+        "/sounds-and-smells/",
+        "/symptoms/airflow/",
+        "/symptoms/appliance-behavior/",
+        "/symptoms/clogging/",
+        "/symptoms/discoloration/",
+        "/symptoms/drainage/",
+        "/symptoms/electrical-behavior/",
+        "/symptoms/heat/",
+        "/symptoms/leaking/",
+        "/symptoms/moisture/",
+        "/symptoms/noise/",
+        "/symptoms/plumbing-behavior/",
+        "/symptoms/smell/",
+        "/symptoms/vibration/",
+        "/symptoms/water-pressure/",
+        "/terms/",
+        "/windows-and-doors/",
+        "/search/",
+        "/404.html",
+        "/audit-nonexistent-page/"
+      ],
+      "usefulDestinations": [
+        "/hvac/ac-vent-sweating/",
+        "/hvac/water-dripping-from-ac-vent/",
+        "/hvac/house-humid-with-ac-running/",
+        "/hvac/ac-ductwork-sweating-in-attic/",
+        "/hvac/water-around-indoor-ac-unit/",
+        "/hvac/ac-filter-wet/",
+        "/moisture-and-mold/garage-smells-musty/",
+        "/hvac/air-handler-sweating/",
+        "/moisture-and-mold/condensation-inside-windows/",
+        "/moisture-and-mold/mold-growing-around-windows/",
+        "/moisture-and-mold/bedroom-smells-musty/",
+        "/moisture-and-mold/mold-growing-on-ceiling/",
+        "/moisture-and-mold/walls-sweating/",
+        "/moisture-and-mold/water-stain-on-ceiling/",
+        "/moisture-and-mold/mold-in-attic/",
+        "/moisture-and-mold/ceiling-wet-after-rain/",
+        "/moisture-and-mold/condensation-between-window-panes/",
+        "/moisture-and-mold/wet-spot-on-wall/",
+        "/moisture-and-mold/wall-wet-after-rain/",
+        "/moisture-and-mold/window-leaking-when-it-rains/",
+        "/moisture-and-mold/front-door-leaking-when-it-rains/",
+        "/moisture-and-mold/water-dripping-from-bathroom-exhaust-fan/"
+      ],
+      "purposeAndAssessment": "Find dampness by building surface, indoor air or HVAC equipment. The broader moisture archive adds heater pooling and freezer frost.",
+      "closestHub": {
+        "path": "/symptoms/moisture/",
+        "shared": 22,
+        "jaccard": 0.917
+      },
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 2,
+          "position": 7.5
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 5,
+          "position": 5.4
+        }
+      },
+      "gscQueries": [],
+      "disposition": "IMPROVE",
+      "change": "Identify site-wide symptom links, label the local guide list and provide 44px symptom targets.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/plumbing/",
+      "type": "primary category",
+      "title": "Plumbing Problem Guides | My House Is Doing What?",
+      "description": "Leaks, drains, toilets, water heaters, pressure, and supply questions.",
+      "canonical": "https://myhouseisdoingwhat.com/plumbing/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 21,
+      "guideLinks": 21,
+      "uniqueGuideLinks": 21,
+      "editorialWords": 26,
+      "internalSources": 103,
+      "inbound": [
+        "/",
+        "/about/",
+        "/appliances/",
+        "/appliances/dishwasher-not-cleaning-dishes/",
+        "/appliances/dishwasher-not-draining/",
+        "/appliances/dishwasher-not-drying-dishes/",
+        "/appliances/dryer-keeps-shutting-off/",
+        "/appliances/dryer-smells-like-burning/",
+        "/appliances/dryer-taking-two-cycles/",
+        "/appliances/freezer-frost-buildup/",
+        "/appliances/refrigerator-running-constantly/",
+        "/attic-and-insulation/",
+        "/bathroom/",
+        "/contact/",
+        "/editorial-policy/",
+        "/electrical/",
+        "/electrical/ceiling-fan-wobbles/",
+        "/electrical/circuit-breaker-keeps-tripping/",
+        "/electrical/circuit-breaker-wont-reset/",
+        "/electrical/electrical-panel-buzzing/",
+        "/electrical/gfci-outlet-keeps-tripping/",
+        "/electrical/gfci-outlet-wont-reset/",
+        "/electrical/half-house-has-no-power/",
+        "/electrical/lights-flicker-randomly/",
+        "/electrical/lights-flicker-when-appliance-turns-on/",
+        "/electrical/no-power-in-one-room/",
+        "/electrical/one-outlet-has-no-power/",
+        "/electrical/outlet-buzzing/",
+        "/electrical/outlet-warm/",
+        "/electrical/smoke-alarm-chirping-after-battery-change/",
+        "/electrical/whole-house-without-power/",
+        "/find-a-problem/",
+        "/garage/",
+        "/hvac/",
+        "/hvac/ac-ductwork-sweating-in-attic/",
+        "/hvac/ac-filter-wet/",
+        "/hvac/ac-keeps-turning-on-and-off/",
+        "/hvac/ac-running-but-not-cooling/",
+        "/hvac/ac-vent-sweating/",
+        "/hvac/air-handler-sweating/",
+        "/hvac/can-replacing-registers-improve-airflow/",
+        "/hvac/furnace-blowing-cold-air/",
+        "/hvac/furnace-smells-like-burning/",
+        "/hvac/house-humid-with-ac-running/",
+        "/hvac/water-around-indoor-ac-unit/",
+        "/hvac/water-dripping-from-ac-vent/",
+        "/hvac/weak-airflow-from-one-vent/",
+        "/moisture-and-mold/",
+        "/moisture-and-mold/bedroom-smells-musty/",
+        "/moisture-and-mold/ceiling-wet-after-rain/",
+        "/moisture-and-mold/condensation-between-window-panes/",
+        "/moisture-and-mold/condensation-inside-windows/",
+        "/moisture-and-mold/front-door-leaking-when-it-rains/",
+        "/moisture-and-mold/garage-smells-musty/",
+        "/moisture-and-mold/mold-growing-around-windows/",
+        "/moisture-and-mold/mold-growing-on-ceiling/",
+        "/moisture-and-mold/mold-in-attic/",
+        "/moisture-and-mold/wall-wet-after-rain/",
+        "/moisture-and-mold/walls-sweating/",
+        "/moisture-and-mold/water-dripping-from-bathroom-exhaust-fan/",
+        "/moisture-and-mold/water-stain-on-ceiling/",
+        "/moisture-and-mold/wet-spot-on-wall/",
+        "/moisture-and-mold/window-leaking-when-it-rains/",
+        "/plumbing/",
+        "/plumbing/garbage-disposal-hums-but-wont-spin/",
+        "/plumbing/house-smells-like-sewer-gas/",
+        "/plumbing/low-water-pressure-one-faucet/",
+        "/plumbing/multiple-drains-back-up-at-same-time/",
+        "/plumbing/sediment-in-bath-water/",
+        "/plumbing/sediment-in-water/",
+        "/plumbing/shower-drain-gurgles-when-toilet-flushes/",
+        "/plumbing/shower-water-pulsing/",
+        "/plumbing/sink-gurgles-when-toilet-flushes/",
+        "/plumbing/sink-leaking-from-drain/",
+        "/plumbing/toilet-bubbles-when-washer-drains/",
+        "/plumbing/toilet-gurgles-randomly/",
+        "/plumbing/toilet-keeps-running-after-flushing/",
+        "/plumbing/toilet-water-rises-when-another-toilet-flushes/",
+        "/plumbing/toilet-whistles-after-flushing/",
+        "/plumbing/water-bill-suddenly-high/",
+        "/plumbing/water-heater-popping-rumbling-noise/",
+        "/plumbing/water-under-water-heater/",
+        "/privacy/",
+        "/sounds-and-smells/",
+        "/symptoms/airflow/",
+        "/symptoms/appliance-behavior/",
+        "/symptoms/clogging/",
+        "/symptoms/discoloration/",
+        "/symptoms/drainage/",
+        "/symptoms/electrical-behavior/",
+        "/symptoms/heat/",
+        "/symptoms/leaking/",
+        "/symptoms/moisture/",
+        "/symptoms/noise/",
+        "/symptoms/plumbing-behavior/",
+        "/symptoms/smell/",
+        "/symptoms/vibration/",
+        "/symptoms/water-pressure/",
+        "/terms/",
+        "/windows-and-doors/",
+        "/search/",
+        "/404.html",
+        "/audit-nonexistent-page/"
+      ],
+      "usefulDestinations": [
+        "/plumbing/toilet-gurgles-randomly/",
+        "/plumbing/toilet-water-rises-when-another-toilet-flushes/",
+        "/plumbing/shower-drain-gurgles-when-toilet-flushes/",
+        "/plumbing/multiple-drains-back-up-at-same-time/",
+        "/plumbing/toilet-bubbles-when-washer-drains/",
+        "/appliances/dishwasher-not-draining/",
+        "/plumbing/toilet-whistles-after-flushing/",
+        "/plumbing/water-under-water-heater/",
+        "/plumbing/sink-leaking-from-drain/",
+        "/plumbing/sediment-in-bath-water/",
+        "/moisture-and-mold/water-stain-on-ceiling/",
+        "/moisture-and-mold/wet-spot-on-wall/",
+        "/plumbing/sink-gurgles-when-toilet-flushes/",
+        "/plumbing/sediment-in-water/",
+        "/plumbing/shower-water-pulsing/",
+        "/plumbing/toilet-keeps-running-after-flushing/",
+        "/plumbing/garbage-disposal-hums-but-wont-spin/",
+        "/plumbing/house-smells-like-sewer-gas/",
+        "/plumbing/water-heater-popping-rumbling-noise/",
+        "/plumbing/water-bill-suddenly-high/",
+        "/plumbing/low-water-pressure-one-faucet/"
+      ],
+      "purposeAndAssessment": "Choose by supply, drain, fixture or water heater. Bathroom shares ten guides but omits most supply problems.",
+      "closestHub": {
+        "path": "/bathroom/",
+        "shared": 10,
+        "jaccard": 0.455
+      },
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 2,
+          "position": 10
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 9,
+          "position": 5.7
+        }
+      },
+      "gscQueries": [],
+      "disposition": "IMPROVE",
+      "change": "Identify site-wide symptom links, label the local guide list and provide 44px symptom targets.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/privacy/",
+      "type": "information",
+      "title": "Privacy Policy | My House Is Doing What?",
+      "description": "Learn how My House Is Doing What? handles website requests, performance measurements, security cookies and email correspondence.",
+      "canonical": "https://myhouseisdoingwhat.com/privacy/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 0,
+      "guideLinks": 0,
+      "uniqueGuideLinks": 0,
+      "editorialWords": 533,
+      "internalSources": 103,
+      "inbound": "Shared shell on all 103 checked paths",
+      "usefulDestinations": [
+        "/",
+        "/find-a-problem/",
+        "/hvac/",
+        "/plumbing/",
+        "/electrical/",
+        "/appliances/",
+        "/search/",
+        "/sitemap.xml",
+        "/moisture-and-mold/"
+      ],
+      "purposeAndAssessment": "Explain hosting, analytics, security cookies, search URLs and email use.",
+      "closestHub": null,
+      "signals": {
+        "recent": null,
+        "long": {
+          "clicks": 0,
+          "impressions": 6,
+          "position": 9.5
+        }
+      },
+      "gscQueries": [],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/sounds-and-smells/",
+      "type": "secondary category",
+      "title": "Sounds & Smells Problem Guides | My House Is Doing What?",
+      "description": "Start with the buzz, hum, whistle, mustiness, or other clue you notice.",
+      "canonical": "https://myhouseisdoingwhat.com/sounds-and-smells/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 5,
+      "guideLinks": 5,
+      "uniqueGuideLinks": 5,
+      "editorialWords": 29,
+      "internalSources": 1,
+      "inbound": [
+        "/"
+      ],
+      "usefulDestinations": [
+        "/appliances/dryer-smells-like-burning/",
+        "/plumbing/house-smells-like-sewer-gas/",
+        "/plumbing/water-heater-popping-rumbling-noise/",
+        "/hvac/furnace-smells-like-burning/",
+        "/electrical/smoke-alarm-chirping-after-battery-change/"
+      ],
+      "purposeAndAssessment": "Find a guide by burning smell, sewer odor, tank noise or alarm chirp. The earlier examples of buzzing, whistling and mustiness were absent.",
+      "closestHub": {
+        "path": "/symptoms/smell/",
+        "shared": 3,
+        "jaccard": 0.429
+      },
+      "signals": {
+        "recent": null,
+        "long": null
+      },
+      "gscQueries": [],
+      "disposition": "IMPROVE",
+      "change": "Identify site-wide symptom links, label the local guide list and provide 44px symptom targets. Correct scope in introduction and metadata.",
+      "revisedDescription": "Find the source of a burning smell, sewer odor, water heater popping, or smoke alarm chirping. For smoke, fire, suspected fuel gas, or a carbon monoxide alarm, leave and call emergency services from safety.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/symptoms/airflow/",
+      "type": "symptom",
+      "title": "Airflow Problems Around the Home | My House Is Doing What?",
+      "description": "Browse homeowner guides connected to airflow symptoms.",
+      "canonical": "https://myhouseisdoingwhat.com/symptoms/airflow/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 5,
+      "guideLinks": 5,
+      "uniqueGuideLinks": 5,
+      "editorialWords": 24,
+      "internalSources": 1,
+      "inbound": [
+        "/hvac/"
+      ],
+      "usefulDestinations": [
+        "/hvac/can-replacing-registers-improve-airflow/",
+        "/hvac/weak-airflow-from-one-vent/",
+        "/hvac/ac-keeps-turning-on-and-off/",
+        "/hvac/ac-running-but-not-cooling/",
+        "/hvac/furnace-blowing-cold-air/"
+      ],
+      "purposeAndAssessment": "Compare a weak outlet, register choices, cycling and heating or cooling performance. A useful five-guide subset of HVAC.",
+      "closestHub": {
+        "path": "/hvac/",
+        "shared": 5,
+        "jaccard": 0.333
+      },
+      "signals": {
+        "recent": null,
+        "long": {
+          "clicks": 0,
+          "impressions": 4,
+          "position": 28
+        }
+      },
+      "gscQueries": [
+        [
+          "airflow problems in house",
+          2,
+          0,
+          52
+        ]
+      ],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/symptoms/appliance-behavior/",
+      "type": "symptom",
+      "title": "Appliance Behavior Problems Around the Home | My House Is Doing What?",
+      "description": "Browse homeowner guides connected to appliance behavior symptoms.",
+      "canonical": "https://myhouseisdoingwhat.com/symptoms/appliance-behavior/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 14,
+      "guideLinks": 14,
+      "uniqueGuideLinks": 14,
+      "editorialWords": 24,
+      "internalSources": 4,
+      "inbound": [
+        "/appliances/",
+        "/hvac/",
+        "/plumbing/",
+        "/sounds-and-smells/"
+      ],
+      "usefulDestinations": [
+        "/appliances/dryer-taking-two-cycles/",
+        "/appliances/dryer-smells-like-burning/",
+        "/appliances/dishwasher-not-drying-dishes/",
+        "/appliances/dishwasher-not-cleaning-dishes/",
+        "/appliances/dishwasher-not-draining/",
+        "/appliances/dryer-keeps-shutting-off/",
+        "/hvac/ac-keeps-turning-on-and-off/",
+        "/hvac/ac-running-but-not-cooling/",
+        "/plumbing/garbage-disposal-hums-but-wont-spin/",
+        "/appliances/refrigerator-running-constantly/",
+        "/plumbing/water-heater-popping-rumbling-noise/",
+        "/hvac/furnace-smells-like-burning/",
+        "/appliances/freezer-frost-buildup/",
+        "/hvac/furnace-blowing-cold-air/"
+      ],
+      "purposeAndAssessment": "Compare performance across household appliances, heating and plumbing equipment. The appliance hub covers only eight of these fourteen.",
+      "closestHub": {
+        "path": "/appliances/",
+        "shared": 8,
+        "jaccard": 0.571
+      },
+      "signals": {
+        "recent": null,
+        "long": {
+          "clicks": 0,
+          "impressions": 2,
+          "position": 7
+        }
+      },
+      "gscQueries": [],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/symptoms/clogging/",
+      "type": "symptom",
+      "title": "Clogging Problems Around the Home | My House Is Doing What?",
+      "description": "Browse homeowner guides connected to clogging symptoms.",
+      "canonical": "https://myhouseisdoingwhat.com/symptoms/clogging/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 6,
+      "guideLinks": 6,
+      "uniqueGuideLinks": 6,
+      "editorialWords": 24,
+      "internalSources": 2,
+      "inbound": [
+        "/bathroom/",
+        "/plumbing/"
+      ],
+      "usefulDestinations": [
+        "/plumbing/toilet-gurgles-randomly/",
+        "/plumbing/toilet-water-rises-when-another-toilet-flushes/",
+        "/plumbing/shower-drain-gurgles-when-toilet-flushes/",
+        "/plumbing/multiple-drains-back-up-at-same-time/",
+        "/plumbing/toilet-bubbles-when-washer-drains/",
+        "/plumbing/sink-gurgles-when-toilet-flushes/"
+      ],
+      "purposeAndAssessment": "Compare signs of a possible restriction after a flush or washer discharge. All six guides appear in Drainage. A sound alone cannot confirm a clog.",
+      "closestHub": {
+        "path": "/symptoms/drainage/",
+        "shared": 6,
+        "jaccard": 0.75
+      },
+      "signals": {
+        "recent": null,
+        "long": null
+      },
+      "gscQueries": [],
+      "disposition": "IMPROVE",
+      "change": "Replace generic intro and metadata with symptom-specific selection guidance.",
+      "revisedDescription": "A gurgle alone can’t confirm a blockage. Look for the fixture that reacts when a toilet flushes or a washer drains. If several drains back up, stop water use and call a plumber promptly.",
+      "followUp": "Consolidation candidate with Drainage only after query and link review."
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/symptoms/discoloration/",
+      "type": "symptom",
+      "title": "Discoloration Problems Around the Home | My House Is Doing What?",
+      "description": "Browse homeowner guides connected to discoloration symptoms.",
+      "canonical": "https://myhouseisdoingwhat.com/symptoms/discoloration/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 18,
+      "guideLinks": 18,
+      "uniqueGuideLinks": 18,
+      "editorialWords": 24,
+      "internalSources": 6,
+      "inbound": [
+        "/attic-and-insulation/",
+        "/bathroom/",
+        "/hvac/",
+        "/moisture-and-mold/",
+        "/plumbing/",
+        "/windows-and-doors/"
+      ],
+      "usefulDestinations": [
+        "/hvac/ac-vent-sweating/",
+        "/hvac/water-dripping-from-ac-vent/",
+        "/hvac/ac-ductwork-sweating-in-attic/",
+        "/hvac/air-handler-sweating/",
+        "/moisture-and-mold/condensation-inside-windows/",
+        "/moisture-and-mold/mold-growing-around-windows/",
+        "/plumbing/sediment-in-bath-water/",
+        "/moisture-and-mold/mold-growing-on-ceiling/",
+        "/moisture-and-mold/water-stain-on-ceiling/",
+        "/moisture-and-mold/mold-in-attic/",
+        "/moisture-and-mold/ceiling-wet-after-rain/",
+        "/moisture-and-mold/condensation-between-window-panes/",
+        "/moisture-and-mold/wet-spot-on-wall/",
+        "/moisture-and-mold/wall-wet-after-rain/",
+        "/moisture-and-mold/window-leaking-when-it-rains/",
+        "/plumbing/sediment-in-water/",
+        "/moisture-and-mold/front-door-leaking-when-it-rains/",
+        "/moisture-and-mold/water-dripping-from-bathroom-exhaust-fan/"
+      ],
+      "purposeAndAssessment": "Separate particles in water from marks on surfaces. Sixteen of eighteen guides overlap with Moisture. The two sediment guides make the distinction useful.",
+      "closestHub": {
+        "path": "/moisture-and-mold/",
+        "shared": 16,
+        "jaccard": 0.667
+      },
+      "signals": {
+        "recent": {
+          "clicks": 1,
+          "impressions": 6,
+          "position": 5.3
+        },
+        "long": {
+          "clicks": 1,
+          "impressions": 7,
+          "position": 6.1
+        }
+      },
+      "gscQueries": [],
+      "disposition": "IMPROVE",
+      "change": "Replace generic intro and metadata with symptom-specific selection guidance.",
+      "revisedDescription": "Is the color in the water itself, or on a surface? Choose a sediment guide for particles in tap or bath water. For a ceiling stain, note recent rain. For marks around windows, check where the moisture appears.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/symptoms/drainage/",
+      "type": "symptom",
+      "title": "Drainage Problems Around the Home | My House Is Doing What?",
+      "description": "Browse homeowner guides connected to drainage symptoms.",
+      "canonical": "https://myhouseisdoingwhat.com/symptoms/drainage/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 8,
+      "guideLinks": 8,
+      "uniqueGuideLinks": 8,
+      "editorialWords": 24,
+      "internalSources": 3,
+      "inbound": [
+        "/appliances/",
+        "/bathroom/",
+        "/plumbing/"
+      ],
+      "usefulDestinations": [
+        "/plumbing/toilet-gurgles-randomly/",
+        "/plumbing/toilet-water-rises-when-another-toilet-flushes/",
+        "/plumbing/shower-drain-gurgles-when-toilet-flushes/",
+        "/plumbing/multiple-drains-back-up-at-same-time/",
+        "/plumbing/toilet-bubbles-when-washer-drains/",
+        "/appliances/dishwasher-not-draining/",
+        "/plumbing/sink-leaking-from-drain/",
+        "/plumbing/sink-gurgles-when-toilet-flushes/"
+      ],
+      "purposeAndAssessment": "Identify the fixture and whether water stays, escapes or backs up. Adds the dishwasher and leaking sink to the six Clogging guides.",
+      "closestHub": {
+        "path": "/symptoms/clogging/",
+        "shared": 6,
+        "jaccard": 0.75
+      },
+      "signals": {
+        "recent": null,
+        "long": null
+      },
+      "gscQueries": [],
+      "disposition": "IMPROVE",
+      "change": "Replace generic intro and metadata with symptom-specific selection guidance.",
+      "revisedDescription": "Start with what the water does. Compare a dishwasher that holds water, a sink drain that leaks, and a toilet flush that makes another fixture bubble. Stop water use and seek urgent help for sewage backup.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/symptoms/electrical-behavior/",
+      "type": "symptom",
+      "title": "Electrical Behavior Problems Around the Home | My House Is Doing What?",
+      "description": "Browse homeowner guides connected to electrical behavior symptoms.",
+      "canonical": "https://myhouseisdoingwhat.com/symptoms/electrical-behavior/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 18,
+      "guideLinks": 18,
+      "uniqueGuideLinks": 18,
+      "editorialWords": 24,
+      "internalSources": 4,
+      "inbound": [
+        "/appliances/",
+        "/electrical/",
+        "/hvac/",
+        "/sounds-and-smells/"
+      ],
+      "usefulDestinations": [
+        "/appliances/dryer-smells-like-burning/",
+        "/electrical/outlet-warm/",
+        "/electrical/lights-flicker-when-appliance-turns-on/",
+        "/electrical/outlet-buzzing/",
+        "/electrical/ceiling-fan-wobbles/",
+        "/appliances/dryer-keeps-shutting-off/",
+        "/electrical/lights-flicker-randomly/",
+        "/electrical/circuit-breaker-keeps-tripping/",
+        "/electrical/circuit-breaker-wont-reset/",
+        "/electrical/no-power-in-one-room/",
+        "/electrical/one-outlet-has-no-power/",
+        "/electrical/gfci-outlet-wont-reset/",
+        "/electrical/gfci-outlet-keeps-tripping/",
+        "/electrical/electrical-panel-buzzing/",
+        "/electrical/half-house-has-no-power/",
+        "/electrical/whole-house-without-power/",
+        "/hvac/furnace-smells-like-burning/",
+        "/electrical/smoke-alarm-chirping-after-battery-change/"
+      ],
+      "purposeAndAssessment": "Compare electrical symptoms across circuits and equipment. The three extra appliance and furnace guides distinguish it from Electrical.",
+      "closestHub": {
+        "path": "/electrical/",
+        "shared": 15,
+        "jaccard": 0.833
+      },
+      "signals": {
+        "recent": null,
+        "long": {
+          "clicks": 0,
+          "impressions": 2,
+          "position": 6.5
+        }
+      },
+      "gscQueries": [],
+      "disposition": "IMPROVE",
+      "change": "Replace generic intro and metadata with symptom-specific selection guidance.",
+      "revisedDescription": "Match the symptom to the device. Compare a dead outlet with a room-wide outage, or a tripping breaker with a GFCI that won’t reset. Stay clear of wet or damaged equipment. For smoke, fire, or active arcing, leave and call emergency services.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/symptoms/heat/",
+      "type": "symptom",
+      "title": "Heat Problems Around the Home | My House Is Doing What?",
+      "description": "Browse homeowner guides connected to heat symptoms.",
+      "canonical": "https://myhouseisdoingwhat.com/symptoms/heat/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 12,
+      "guideLinks": 12,
+      "uniqueGuideLinks": 12,
+      "editorialWords": 24,
+      "internalSources": 7,
+      "inbound": [
+        "/appliances/",
+        "/electrical/",
+        "/garage/",
+        "/hvac/",
+        "/moisture-and-mold/",
+        "/plumbing/",
+        "/sounds-and-smells/"
+      ],
+      "usefulDestinations": [
+        "/hvac/house-humid-with-ac-running/",
+        "/appliances/dryer-taking-two-cycles/",
+        "/appliances/dryer-smells-like-burning/",
+        "/electrical/outlet-warm/",
+        "/plumbing/water-under-water-heater/",
+        "/appliances/dryer-keeps-shutting-off/",
+        "/hvac/ac-keeps-turning-on-and-off/",
+        "/hvac/ac-running-but-not-cooling/",
+        "/appliances/refrigerator-running-constantly/",
+        "/plumbing/water-heater-popping-rumbling-noise/",
+        "/hvac/furnace-smells-like-burning/",
+        "/hvac/furnace-blowing-cold-air/"
+      ],
+      "purposeAndAssessment": "Separate unsafe warmth or burning odors from heating and cooling performance. The twelve cards mix both meanings.",
+      "closestHub": {
+        "path": "/symptoms/appliance-behavior/",
+        "shared": 9,
+        "jaccard": 0.529
+      },
+      "signals": {
+        "recent": null,
+        "long": null
+      },
+      "gscQueries": [],
+      "disposition": "IMPROVE",
+      "change": "Replace generic intro and metadata with symptom-specific selection guidance.",
+      "revisedDescription": "Does something feel unusually hot, or is a room or appliance failing to cool? Choose by equipment and timing. Stop using a hot outlet or equipment with a burning odor. For smoke or fire, leave and call emergency services.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/symptoms/leaking/",
+      "type": "symptom",
+      "title": "Leaking Problems Around the Home | My House Is Doing What?",
+      "description": "Browse homeowner guides connected to leaking symptoms.",
+      "canonical": "https://myhouseisdoingwhat.com/symptoms/leaking/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 17,
+      "guideLinks": 17,
+      "uniqueGuideLinks": 17,
+      "editorialWords": 24,
+      "internalSources": 7,
+      "inbound": [
+        "/attic-and-insulation/",
+        "/bathroom/",
+        "/garage/",
+        "/hvac/",
+        "/moisture-and-mold/",
+        "/plumbing/",
+        "/windows-and-doors/"
+      ],
+      "usefulDestinations": [
+        "/hvac/ac-vent-sweating/",
+        "/hvac/water-dripping-from-ac-vent/",
+        "/hvac/ac-ductwork-sweating-in-attic/",
+        "/hvac/water-around-indoor-ac-unit/",
+        "/hvac/ac-filter-wet/",
+        "/plumbing/water-under-water-heater/",
+        "/hvac/air-handler-sweating/",
+        "/plumbing/sink-leaking-from-drain/",
+        "/moisture-and-mold/water-stain-on-ceiling/",
+        "/moisture-and-mold/ceiling-wet-after-rain/",
+        "/moisture-and-mold/wet-spot-on-wall/",
+        "/moisture-and-mold/wall-wet-after-rain/",
+        "/moisture-and-mold/window-leaking-when-it-rains/",
+        "/moisture-and-mold/front-door-leaking-when-it-rains/",
+        "/plumbing/toilet-keeps-running-after-flushing/",
+        "/moisture-and-mold/water-dripping-from-bathroom-exhaust-fan/",
+        "/plumbing/water-bill-suddenly-high/"
+      ],
+      "purposeAndAssessment": "Compare visible liquid, suspected loss and water use. Includes billing and running toilets alongside equipment and rain entry.",
+      "closestHub": {
+        "path": "/symptoms/moisture/",
+        "shared": 14,
+        "jaccard": 0.519
+      },
+      "signals": {
+        "recent": null,
+        "long": {
+          "clicks": 0,
+          "impressions": 2,
+          "position": 3
+        }
+      },
+      "gscQueries": [],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/symptoms/moisture/",
+      "type": "symptom",
+      "title": "Moisture Problems Around the Home | My House Is Doing What?",
+      "description": "Browse homeowner guides connected to moisture symptoms.",
+      "canonical": "https://myhouseisdoingwhat.com/symptoms/moisture/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 24,
+      "guideLinks": 24,
+      "uniqueGuideLinks": 24,
+      "editorialWords": 24,
+      "internalSources": 8,
+      "inbound": [
+        "/appliances/",
+        "/attic-and-insulation/",
+        "/bathroom/",
+        "/garage/",
+        "/hvac/",
+        "/moisture-and-mold/",
+        "/plumbing/",
+        "/windows-and-doors/"
+      ],
+      "usefulDestinations": [
+        "/hvac/ac-vent-sweating/",
+        "/hvac/water-dripping-from-ac-vent/",
+        "/hvac/house-humid-with-ac-running/",
+        "/hvac/ac-ductwork-sweating-in-attic/",
+        "/hvac/water-around-indoor-ac-unit/",
+        "/hvac/ac-filter-wet/",
+        "/moisture-and-mold/garage-smells-musty/",
+        "/plumbing/water-under-water-heater/",
+        "/hvac/air-handler-sweating/",
+        "/moisture-and-mold/condensation-inside-windows/",
+        "/moisture-and-mold/mold-growing-around-windows/",
+        "/moisture-and-mold/bedroom-smells-musty/",
+        "/moisture-and-mold/mold-growing-on-ceiling/",
+        "/moisture-and-mold/walls-sweating/",
+        "/moisture-and-mold/water-stain-on-ceiling/",
+        "/moisture-and-mold/mold-in-attic/",
+        "/moisture-and-mold/ceiling-wet-after-rain/",
+        "/moisture-and-mold/condensation-between-window-panes/",
+        "/moisture-and-mold/wet-spot-on-wall/",
+        "/moisture-and-mold/wall-wet-after-rain/",
+        "/moisture-and-mold/window-leaking-when-it-rains/",
+        "/moisture-and-mold/front-door-leaking-when-it-rains/",
+        "/moisture-and-mold/water-dripping-from-bathroom-exhaust-fan/",
+        "/appliances/freezer-frost-buildup/"
+      ],
+      "purposeAndAssessment": "Choose by where dampness appears, including a water heater or freezer. Twenty-two guides overlap with Moisture & Mold, and broad moisture queries appear in Search Console.",
+      "closestHub": {
+        "path": "/moisture-and-mold/",
+        "shared": 22,
+        "jaccard": 0.917
+      },
+      "signals": {
+        "recent": null,
+        "long": {
+          "clicks": 0,
+          "impressions": 11,
+          "position": 46.6
+        }
+      },
+      "gscQueries": [
+        [
+          "moisture buildup",
+          1,
+          0,
+          62
+        ],
+        [
+          "moisture problem",
+          5,
+          0,
+          68
+        ],
+        [
+          "moisture problems",
+          1,
+          0,
+          83
+        ]
+      ],
+      "disposition": "IMPROVE",
+      "change": "Replace generic intro and metadata with symptom-specific selection guidance.",
+      "revisedDescription": "Start where the dampness appears. Compare condensation on a window or AC vent with a wall or ceiling that gets wet after rain. For water under a heater or frost inside a freezer, use the equipment guide.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/symptoms/noise/",
+      "type": "symptom",
+      "title": "Noise Problems Around the Home | My House Is Doing What?",
+      "description": "Browse homeowner guides connected to noise symptoms.",
+      "canonical": "https://myhouseisdoingwhat.com/symptoms/noise/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 14,
+      "guideLinks": 14,
+      "uniqueGuideLinks": 14,
+      "editorialWords": 24,
+      "internalSources": 5,
+      "inbound": [
+        "/appliances/",
+        "/bathroom/",
+        "/electrical/",
+        "/plumbing/",
+        "/sounds-and-smells/"
+      ],
+      "usefulDestinations": [
+        "/plumbing/toilet-gurgles-randomly/",
+        "/plumbing/toilet-water-rises-when-another-toilet-flushes/",
+        "/plumbing/shower-drain-gurgles-when-toilet-flushes/",
+        "/plumbing/multiple-drains-back-up-at-same-time/",
+        "/plumbing/toilet-bubbles-when-washer-drains/",
+        "/electrical/outlet-buzzing/",
+        "/plumbing/toilet-whistles-after-flushing/",
+        "/electrical/ceiling-fan-wobbles/",
+        "/plumbing/sink-gurgles-when-toilet-flushes/",
+        "/electrical/electrical-panel-buzzing/",
+        "/plumbing/garbage-disposal-hums-but-wont-spin/",
+        "/appliances/refrigerator-running-constantly/",
+        "/plumbing/water-heater-popping-rumbling-noise/",
+        "/electrical/smoke-alarm-chirping-after-battery-change/"
+      ],
+      "purposeAndAssessment": "Identify the source and timing of gurgling, buzzing, whistling, popping and chirping. Includes fourteen guides across systems.",
+      "closestHub": {
+        "path": "/symptoms/clogging/",
+        "shared": 6,
+        "jaccard": 0.429
+      },
+      "signals": {
+        "recent": null,
+        "long": null
+      },
+      "gscQueries": [],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/symptoms/plumbing-behavior/",
+      "type": "symptom",
+      "title": "Plumbing Behavior Problems Around the Home | My House Is Doing What?",
+      "description": "Browse homeowner guides connected to plumbing behavior symptoms.",
+      "canonical": "https://myhouseisdoingwhat.com/symptoms/plumbing-behavior/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 8,
+      "guideLinks": 8,
+      "uniqueGuideLinks": 8,
+      "editorialWords": 24,
+      "internalSources": 2,
+      "inbound": [
+        "/bathroom/",
+        "/plumbing/"
+      ],
+      "usefulDestinations": [
+        "/plumbing/toilet-whistles-after-flushing/",
+        "/plumbing/sediment-in-bath-water/",
+        "/plumbing/sediment-in-water/",
+        "/plumbing/shower-water-pulsing/",
+        "/plumbing/toilet-keeps-running-after-flushing/",
+        "/plumbing/garbage-disposal-hums-but-wont-spin/",
+        "/plumbing/water-bill-suddenly-high/",
+        "/plumbing/low-water-pressure-one-faucet/"
+      ],
+      "purposeAndAssessment": "Compare changes in flow, water appearance, fixture operation and consumption. Covers eight guides within Plumbing.",
+      "closestHub": {
+        "path": "/plumbing/",
+        "shared": 8,
+        "jaccard": 0.381
+      },
+      "signals": {
+        "recent": null,
+        "long": null
+      },
+      "gscQueries": [],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/symptoms/smell/",
+      "type": "symptom",
+      "title": "Smell Problems Around the Home | My House Is Doing What?",
+      "description": "Browse homeowner guides connected to smell symptoms.",
+      "canonical": "https://myhouseisdoingwhat.com/symptoms/smell/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 5,
+      "guideLinks": 5,
+      "uniqueGuideLinks": 5,
+      "editorialWords": 24,
+      "internalSources": 6,
+      "inbound": [
+        "/appliances/",
+        "/garage/",
+        "/hvac/",
+        "/moisture-and-mold/",
+        "/plumbing/",
+        "/sounds-and-smells/"
+      ],
+      "usefulDestinations": [
+        "/appliances/dryer-smells-like-burning/",
+        "/moisture-and-mold/garage-smells-musty/",
+        "/moisture-and-mold/bedroom-smells-musty/",
+        "/plumbing/house-smells-like-sewer-gas/",
+        "/hvac/furnace-smells-like-burning/"
+      ],
+      "purposeAndAssessment": "Separate musty rooms from sewer and burning odors. Only three of five guides appear in Sounds & Smells.",
+      "closestHub": {
+        "path": "/sounds-and-smells/",
+        "shared": 3,
+        "jaccard": 0.429
+      },
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 2,
+          "position": 11
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 2,
+          "position": 11
+        }
+      },
+      "gscQueries": [],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/symptoms/vibration/",
+      "type": "symptom",
+      "title": "Vibration Problems Around the Home | My House Is Doing What?",
+      "description": "Browse homeowner guides connected to vibration symptoms.",
+      "canonical": "https://myhouseisdoingwhat.com/symptoms/vibration/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 1,
+      "guideLinks": 1,
+      "uniqueGuideLinks": 1,
+      "editorialWords": 24,
+      "internalSources": 1,
+      "inbound": [
+        "/electrical/"
+      ],
+      "usefulDestinations": [
+        "/electrical/ceiling-fan-wobbles/"
+      ],
+      "purposeAndAssessment": "A single ceiling-fan guide supports the vibration link from Electrical. The archive adds little comparison value today, but impressions and navigation justify further review.",
+      "closestHub": {
+        "path": "/symptoms/noise/",
+        "shared": 1,
+        "jaccard": 0.071
+      },
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 1,
+          "position": 33
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 5,
+          "position": 14.8
+        }
+      },
+      "gscQueries": [],
+      "disposition": "INDEXABILITY REVIEW REQUIRED",
+      "change": null,
+      "followUp": "Check canonical selection, backlinks and demand before considering a direct link."
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/symptoms/water-pressure/",
+      "type": "symptom",
+      "title": "Water Pressure Problems Around the Home | My House Is Doing What?",
+      "description": "Browse homeowner guides connected to water pressure symptoms.",
+      "canonical": "https://myhouseisdoingwhat.com/symptoms/water-pressure/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 2,
+      "guideLinks": 2,
+      "uniqueGuideLinks": 2,
+      "editorialWords": 24,
+      "internalSources": 2,
+      "inbound": [
+        "/bathroom/",
+        "/plumbing/"
+      ],
+      "usefulDestinations": [
+        "/plumbing/shower-water-pulsing/",
+        "/plumbing/low-water-pressure-one-faucet/"
+      ],
+      "purposeAndAssessment": "Compare pulsing shower water with weak flow at one faucet. Two distinct observations make a useful choice despite the small collection.",
+      "closestHub": {
+        "path": "/symptoms/plumbing-behavior/",
+        "shared": 2,
+        "jaccard": 0.25
+      },
+      "signals": {
+        "recent": null,
+        "long": null
+      },
+      "gscQueries": [],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/terms/",
+      "type": "information",
+      "title": "Terms & Disclaimer | My House Is Doing What?",
+      "description": "Important limitations for using My House Is Doing What?.",
+      "canonical": "https://myhouseisdoingwhat.com/terms/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 0,
+      "guideLinks": 0,
+      "uniqueGuideLinks": 0,
+      "editorialWords": 125,
+      "internalSources": 103,
+      "inbound": "Shared shell on all 103 checked paths",
+      "usefulDestinations": [
+        "/",
+        "/find-a-problem/",
+        "/hvac/",
+        "/plumbing/",
+        "/electrical/",
+        "/appliances/",
+        "/search/",
+        "/sitemap.xml",
+        "/moisture-and-mold/"
+      ],
+      "purposeAndAssessment": "Explain limitations of educational information and emergency guidance.",
+      "closestHub": null,
+      "signals": {
+        "recent": null,
+        "long": null
+      },
+      "gscQueries": [],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/windows-and-doors/",
+      "type": "secondary category",
+      "title": "Windows & Doors Problem Guides | My House Is Doing What?",
+      "description": "Drafts, condensation, sticking, gaps, locks, and water intrusion.",
+      "canonical": "https://myhouseisdoingwhat.com/windows-and-doors/",
+      "robots": "default",
+      "sitemap": true,
+      "status": 200,
+      "associated": 5,
+      "guideLinks": 5,
+      "uniqueGuideLinks": 5,
+      "editorialWords": 25,
+      "internalSources": 1,
+      "inbound": [
+        "/"
+      ],
+      "usefulDestinations": [
+        "/moisture-and-mold/condensation-inside-windows/",
+        "/moisture-and-mold/mold-growing-around-windows/",
+        "/moisture-and-mold/walls-sweating/",
+        "/moisture-and-mold/condensation-between-window-panes/",
+        "/moisture-and-mold/front-door-leaking-when-it-rains/"
+      ],
+      "purposeAndAssessment": "Compare condensation locations, window mold, wet walls and a leaking door. The former introduction promised locks, sticking and drafts.",
+      "closestHub": {
+        "path": "/moisture-and-mold/",
+        "shared": 5,
+        "jaccard": 0.227
+      },
+      "signals": {
+        "recent": {
+          "clicks": 0,
+          "impressions": 1,
+          "position": 81
+        },
+        "long": {
+          "clicks": 0,
+          "impressions": 1,
+          "position": 81
+        }
+      },
+      "gscQueries": [],
+      "disposition": "IMPROVE",
+      "change": "Identify site-wide symptom links, label the local guide list and provide 44px symptom targets. Correct scope in introduction and metadata.",
+      "revisedDescription": "Look for moisture on the room side of a window, between panes, or around the frame. Compare those clues with rain entering at a front door or dampness on a nearby wall.",
+      "followUp": null
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/search/",
+      "type": "search",
+      "title": "Search Home Problem Guides | My House Is Doing What?",
+      "description": "Search My House Is Doing What? by symptom, system, location, or phrase.",
+      "canonical": "https://myhouseisdoingwhat.com/search/",
+      "robots": "noindex, follow",
+      "sitemap": false,
+      "status": 200,
+      "associated": 69,
+      "guideLinks": 69,
+      "uniqueGuideLinks": 69,
+      "editorialWords": 2414,
+      "internalSources": 103,
+      "inbound": "Shared shell on all 103 checked paths",
+      "usefulDestinations": [
+        "/",
+        "/find-a-problem/",
+        "/hvac/",
+        "/plumbing/",
+        "/electrical/",
+        "/appliances/",
+        "/search/",
+        "/hvac/ac-vent-sweating/",
+        "/hvac/water-dripping-from-ac-vent/",
+        "/hvac/house-humid-with-ac-running/",
+        "/hvac/ac-ductwork-sweating-in-attic/",
+        "/hvac/water-around-indoor-ac-unit/",
+        "/hvac/ac-filter-wet/",
+        "/plumbing/toilet-gurgles-randomly/",
+        "/plumbing/toilet-water-rises-when-another-toilet-flushes/"
+      ],
+      "purposeAndAssessment": "Find guides by text. All 69 guide links appear in the initial listing. The robots rule prevents a crawler from reading the noindex instruction.",
+      "closestHub": null,
+      "signals": {
+        "recent": null,
+        "long": null
+      },
+      "gscQueries": [],
+      "disposition": "INDEXABILITY REVIEW REQUIRED",
+      "change": null,
+      "followUp": "Owner review of crawler access to existing noindex."
+    },
+    {
+      "url": "https://myhouseisdoingwhat.com/404.html",
+      "type": "404.html",
+      "title": "Page Not Found | My House Is Doing What?",
+      "description": "The requested home problem guide could not be found.",
+      "canonical": null,
+      "robots": "noindex",
+      "sitemap": false,
+      "status": 200,
+      "associated": 0,
+      "guideLinks": 0,
+      "uniqueGuideLinks": 0,
+      "editorialWords": 35,
+      "internalSources": 0,
+      "inbound": [],
+      "usefulDestinations": [
+        "/",
+        "/find-a-problem/",
+        "/hvac/",
+        "/plumbing/",
+        "/electrical/",
+        "/appliances/",
+        "/search/",
+        "/sitemap.xml",
+        "/moisture-and-mold/"
+      ],
+      "purposeAndAssessment": "Recovery page with Search and Finder links. The direct static asset returns 200, while an unknown URL returns 404 with the same recovery content.",
+      "closestHub": null,
+      "signals": {
+        "recent": null,
+        "long": null
+      },
+      "gscQueries": [],
+      "disposition": "KEEP",
+      "change": null,
+      "followUp": null
+    }
+  ],
+  "overlap": [
+    [
+      "/appliances/",
+      "/plumbing/",
+      1,
+      0.036,
+      0.125
+    ],
+    [
+      "/appliances/",
+      "/sounds-and-smells/",
+      1,
+      0.083,
+      0.2
+    ],
+    [
+      "/appliances/",
+      "/symptoms/appliance-behavior/",
+      8,
+      0.571,
+      1
+    ],
+    [
+      "/appliances/",
+      "/symptoms/drainage/",
+      1,
+      0.067,
+      0.125
+    ],
+    [
+      "/appliances/",
+      "/symptoms/electrical-behavior/",
+      2,
+      0.083,
+      0.25
+    ],
+    [
+      "/appliances/",
+      "/symptoms/heat/",
+      4,
+      0.25,
+      0.5
+    ],
+    [
+      "/appliances/",
+      "/symptoms/moisture/",
+      1,
+      0.032,
+      0.125
+    ],
+    [
+      "/appliances/",
+      "/symptoms/noise/",
+      1,
+      0.048,
+      0.125
+    ],
+    [
+      "/appliances/",
+      "/symptoms/smell/",
+      1,
+      0.083,
+      0.2
+    ],
+    [
+      "/attic-and-insulation/",
+      "/bathroom/",
+      1,
+      0.063,
+      0.167
+    ],
+    [
+      "/attic-and-insulation/",
+      "/hvac/",
+      3,
+      0.167,
+      0.5
+    ],
+    [
+      "/attic-and-insulation/",
+      "/moisture-and-mold/",
+      6,
+      0.273,
+      1
+    ],
+    [
+      "/attic-and-insulation/",
+      "/plumbing/",
+      1,
+      0.038,
+      0.167
+    ],
+    [
+      "/attic-and-insulation/",
+      "/symptoms/discoloration/",
+      6,
+      0.333,
+      1
+    ],
+    [
+      "/attic-and-insulation/",
+      "/symptoms/leaking/",
+      4,
+      0.211,
+      0.667
+    ],
+    [
+      "/attic-and-insulation/",
+      "/symptoms/moisture/",
+      6,
+      0.25,
+      1
+    ],
+    [
+      "/bathroom/",
+      "/moisture-and-mold/",
+      1,
+      0.031,
+      0.091
+    ],
+    [
+      "/bathroom/",
+      "/plumbing/",
+      10,
+      0.455,
+      0.909
+    ],
+    [
+      "/bathroom/",
+      "/symptoms/clogging/",
+      6,
+      0.545,
+      1
+    ],
+    [
+      "/bathroom/",
+      "/symptoms/discoloration/",
+      2,
+      0.074,
+      0.182
+    ],
+    [
+      "/bathroom/",
+      "/symptoms/drainage/",
+      6,
+      0.462,
+      0.75
+    ],
+    [
+      "/bathroom/",
+      "/symptoms/leaking/",
+      1,
+      0.037,
+      0.091
+    ],
+    [
+      "/bathroom/",
+      "/symptoms/moisture/",
+      1,
+      0.029,
+      0.091
+    ],
+    [
+      "/bathroom/",
+      "/symptoms/noise/",
+      7,
+      0.389,
+      0.636
+    ],
+    [
+      "/bathroom/",
+      "/symptoms/plumbing-behavior/",
+      4,
+      0.267,
+      0.5
+    ],
+    [
+      "/bathroom/",
+      "/symptoms/water-pressure/",
+      1,
+      0.083,
+      0.5
+    ],
+    [
+      "/electrical/",
+      "/sounds-and-smells/",
+      1,
+      0.053,
+      0.2
+    ],
+    [
+      "/electrical/",
+      "/symptoms/electrical-behavior/",
+      15,
+      0.833,
+      1
+    ],
+    [
+      "/electrical/",
+      "/symptoms/heat/",
+      1,
+      0.038,
+      0.083
+    ],
+    [
+      "/electrical/",
+      "/symptoms/noise/",
+      4,
+      0.16,
+      0.286
+    ],
+    [
+      "/electrical/",
+      "/symptoms/vibration/",
+      1,
+      0.067,
+      1
+    ],
+    [
+      "/garage/",
+      "/moisture-and-mold/",
+      1,
+      0.043,
+      0.5
+    ],
+    [
+      "/garage/",
+      "/plumbing/",
+      1,
+      0.045,
+      0.5
+    ],
+    [
+      "/garage/",
+      "/symptoms/heat/",
+      1,
+      0.077,
+      0.5
+    ],
+    [
+      "/garage/",
+      "/symptoms/leaking/",
+      1,
+      0.056,
+      0.5
+    ],
+    [
+      "/garage/",
+      "/symptoms/moisture/",
+      2,
+      0.083,
+      1
+    ],
+    [
+      "/garage/",
+      "/symptoms/smell/",
+      1,
+      0.167,
+      0.5
+    ],
+    [
+      "/hvac/",
+      "/moisture-and-mold/",
+      9,
+      0.321,
+      0.6
+    ],
+    [
+      "/hvac/",
+      "/plumbing/",
+      1,
+      0.029,
+      0.067
+    ],
+    [
+      "/hvac/",
+      "/sounds-and-smells/",
+      1,
+      0.053,
+      0.2
+    ],
+    [
+      "/hvac/",
+      "/symptoms/airflow/",
+      5,
+      0.333,
+      1
+    ],
+    [
+      "/hvac/",
+      "/symptoms/appliance-behavior/",
+      4,
+      0.16,
+      0.286
+    ],
+    [
+      "/hvac/",
+      "/symptoms/discoloration/",
+      6,
+      0.222,
+      0.4
+    ],
+    [
+      "/hvac/",
+      "/symptoms/electrical-behavior/",
+      1,
+      0.031,
+      0.067
+    ],
+    [
+      "/hvac/",
+      "/symptoms/heat/",
+      5,
+      0.227,
+      0.417
+    ],
+    [
+      "/hvac/",
+      "/symptoms/leaking/",
+      7,
+      0.28,
+      0.467
+    ],
+    [
+      "/hvac/",
+      "/symptoms/moisture/",
+      9,
+      0.3,
+      0.6
+    ],
+    [
+      "/hvac/",
+      "/symptoms/smell/",
+      1,
+      0.053,
+      0.2
+    ],
+    [
+      "/moisture-and-mold/",
+      "/plumbing/",
+      2,
+      0.049,
+      0.095
+    ],
+    [
+      "/moisture-and-mold/",
+      "/symptoms/discoloration/",
+      16,
+      0.667,
+      0.889
+    ],
+    [
+      "/moisture-and-mold/",
+      "/symptoms/heat/",
+      1,
+      0.03,
+      0.083
+    ],
+    [
+      "/moisture-and-mold/",
+      "/symptoms/leaking/",
+      13,
+      0.5,
+      0.765
+    ],
+    [
+      "/moisture-and-mold/",
+      "/symptoms/moisture/",
+      22,
+      0.917,
+      1
+    ],
+    [
+      "/moisture-and-mold/",
+      "/symptoms/smell/",
+      2,
+      0.08,
+      0.4
+    ],
+    [
+      "/moisture-and-mold/",
+      "/windows-and-doors/",
+      5,
+      0.227,
+      1
+    ],
+    [
+      "/plumbing/",
+      "/sounds-and-smells/",
+      2,
+      0.083,
+      0.4
+    ],
+    [
+      "/plumbing/",
+      "/symptoms/appliance-behavior/",
+      3,
+      0.094,
+      0.214
+    ],
+    [
+      "/plumbing/",
+      "/symptoms/clogging/",
+      6,
+      0.286,
+      1
+    ],
+    [
+      "/plumbing/",
+      "/symptoms/discoloration/",
+      4,
+      0.114,
+      0.222
+    ],
+    [
+      "/plumbing/",
+      "/symptoms/drainage/",
+      8,
+      0.381,
+      1
+    ],
+    [
+      "/plumbing/",
+      "/symptoms/heat/",
+      2,
+      0.065,
+      0.167
+    ],
+    [
+      "/plumbing/",
+      "/symptoms/leaking/",
+      6,
+      0.188,
+      0.353
+    ],
+    [
+      "/plumbing/",
+      "/symptoms/moisture/",
+      3,
+      0.071,
+      0.143
+    ],
+    [
+      "/plumbing/",
+      "/symptoms/noise/",
+      9,
+      0.346,
+      0.643
+    ],
+    [
+      "/plumbing/",
+      "/symptoms/plumbing-behavior/",
+      8,
+      0.381,
+      1
+    ],
+    [
+      "/plumbing/",
+      "/symptoms/smell/",
+      1,
+      0.04,
+      0.2
+    ],
+    [
+      "/plumbing/",
+      "/symptoms/water-pressure/",
+      2,
+      0.095,
+      1
+    ],
+    [
+      "/sounds-and-smells/",
+      "/symptoms/appliance-behavior/",
+      3,
+      0.188,
+      0.6
+    ],
+    [
+      "/sounds-and-smells/",
+      "/symptoms/electrical-behavior/",
+      3,
+      0.15,
+      0.6
+    ],
+    [
+      "/sounds-and-smells/",
+      "/symptoms/heat/",
+      3,
+      0.214,
+      0.6
+    ],
+    [
+      "/sounds-and-smells/",
+      "/symptoms/noise/",
+      2,
+      0.118,
+      0.4
+    ],
+    [
+      "/sounds-and-smells/",
+      "/symptoms/smell/",
+      3,
+      0.429,
+      0.6
+    ],
+    [
+      "/symptoms/airflow/",
+      "/symptoms/appliance-behavior/",
+      3,
+      0.188,
+      0.6
+    ],
+    [
+      "/symptoms/airflow/",
+      "/symptoms/heat/",
+      3,
+      0.214,
+      0.6
+    ],
+    [
+      "/symptoms/appliance-behavior/",
+      "/symptoms/drainage/",
+      1,
+      0.048,
+      0.125
+    ],
+    [
+      "/symptoms/appliance-behavior/",
+      "/symptoms/electrical-behavior/",
+      3,
+      0.103,
+      0.214
+    ],
+    [
+      "/symptoms/appliance-behavior/",
+      "/symptoms/heat/",
+      9,
+      0.529,
+      0.75
+    ],
+    [
+      "/symptoms/appliance-behavior/",
+      "/symptoms/moisture/",
+      1,
+      0.027,
+      0.071
+    ],
+    [
+      "/symptoms/appliance-behavior/",
+      "/symptoms/noise/",
+      3,
+      0.12,
+      0.214
+    ],
+    [
+      "/symptoms/appliance-behavior/",
+      "/symptoms/plumbing-behavior/",
+      1,
+      0.048,
+      0.125
+    ],
+    [
+      "/symptoms/appliance-behavior/",
+      "/symptoms/smell/",
+      2,
+      0.118,
+      0.4
+    ],
+    [
+      "/symptoms/clogging/",
+      "/symptoms/drainage/",
+      6,
+      0.75,
+      1
+    ],
+    [
+      "/symptoms/clogging/",
+      "/symptoms/noise/",
+      6,
+      0.429,
+      1
+    ],
+    [
+      "/symptoms/discoloration/",
+      "/symptoms/leaking/",
+      11,
+      0.458,
+      0.647
+    ],
+    [
+      "/symptoms/discoloration/",
+      "/symptoms/moisture/",
+      16,
+      0.615,
+      0.889
+    ],
+    [
+      "/symptoms/discoloration/",
+      "/symptoms/plumbing-behavior/",
+      2,
+      0.083,
+      0.25
+    ],
+    [
+      "/symptoms/discoloration/",
+      "/windows-and-doors/",
+      4,
+      0.211,
+      0.8
+    ],
+    [
+      "/symptoms/drainage/",
+      "/symptoms/leaking/",
+      1,
+      0.042,
+      0.125
+    ],
+    [
+      "/symptoms/drainage/",
+      "/symptoms/noise/",
+      6,
+      0.375,
+      0.75
+    ],
+    [
+      "/symptoms/electrical-behavior/",
+      "/symptoms/heat/",
+      4,
+      0.154,
+      0.333
+    ],
+    [
+      "/symptoms/electrical-behavior/",
+      "/symptoms/noise/",
+      4,
+      0.143,
+      0.286
+    ],
+    [
+      "/symptoms/electrical-behavior/",
+      "/symptoms/smell/",
+      2,
+      0.095,
+      0.4
+    ],
+    [
+      "/symptoms/electrical-behavior/",
+      "/symptoms/vibration/",
+      1,
+      0.056,
+      1
+    ],
+    [
+      "/symptoms/heat/",
+      "/symptoms/leaking/",
+      1,
+      0.036,
+      0.083
+    ],
+    [
+      "/symptoms/heat/",
+      "/symptoms/moisture/",
+      2,
+      0.059,
+      0.167
+    ],
+    [
+      "/symptoms/heat/",
+      "/symptoms/noise/",
+      2,
+      0.083,
+      0.167
+    ],
+    [
+      "/symptoms/heat/",
+      "/symptoms/smell/",
+      2,
+      0.133,
+      0.4
+    ],
+    [
+      "/symptoms/leaking/",
+      "/symptoms/moisture/",
+      14,
+      0.519,
+      0.824
+    ],
+    [
+      "/symptoms/leaking/",
+      "/symptoms/plumbing-behavior/",
+      2,
+      0.087,
+      0.25
+    ],
+    [
+      "/symptoms/leaking/",
+      "/windows-and-doors/",
+      1,
+      0.048,
+      0.2
+    ],
+    [
+      "/symptoms/moisture/",
+      "/symptoms/smell/",
+      2,
+      0.074,
+      0.4
+    ],
+    [
+      "/symptoms/moisture/",
+      "/windows-and-doors/",
+      5,
+      0.208,
+      1
+    ],
+    [
+      "/symptoms/noise/",
+      "/symptoms/plumbing-behavior/",
+      2,
+      0.1,
+      0.25
+    ],
+    [
+      "/symptoms/noise/",
+      "/symptoms/vibration/",
+      1,
+      0.071,
+      1
+    ],
+    [
+      "/symptoms/plumbing-behavior/",
+      "/symptoms/water-pressure/",
+      2,
+      0.25,
+      1
+    ]
+  ]
+}
